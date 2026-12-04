@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAC Ikeja 2027 Calendar — Admin Dashboard</title>
+<style>
+:root{--navy:#0B2A5B;--navy2:#102a4c;--ink:#0d1b2a;--red:#C8102E;--gold:#E0A800;--paper:#f4f6fa;--card:#fff;--line:#e3e8f0;--muted:#5b6b82;--thanks:#0B2A5B;--fast:#2E9E5B;--revival:#8E7CC3;--lead:#E0A800;--workers:#E86FA0;--holiday:#1FA2B8;--prog:#C79A4A;--shadow:0 2px 10px rgba(16,42,76,.08);--shadow2:0 10px 30px rgba(16,42,76,.18);}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:'Aptos','Avenir Next',Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+img{max-width:100%;display:block}
+.wrap{max-width:1040px;margin:0 auto;padding:0 14px 60px}
+.banner{max-width:1040px;margin:14px auto 0;padding:0 14px}
+.banner img{width:100%;border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero{margin:14px -14px 0;padding:22px 18px 20px;background:linear-gradient(135deg,#0B2A5B 0%,#143a7a 100%);color:#fff;border-radius:0 0 16px 16px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(224,168,0,.18)}
+.hero:after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:linear-gradient(90deg,var(--gold),var(--red))}
+.hid{font-size:13px;font-weight:800;letter-spacing:1px}.hid span{color:#bcd0f2;font-weight:700}
+.htag{font-size:12px;font-style:italic;color:#cfe0ff;margin-top:2px}
+.hbig{font-size:clamp(22px,6vw,34px);font-weight:900;letter-spacing:1px;margin-top:10px}
+.hbig b{color:var(--gold)}
+.title{margin:16px 0 4px;font-size:clamp(20px,4.4vw,30px);font-weight:800;color:var(--navy);letter-spacing:-.2px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px;margin:14px 0}
+.btn{appearance:none;border:0;border-radius:10px;padding:11px 16px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;transition:.15s}
+.btn:active{transform:translateY(1px)}.btn:disabled{opacity:.6;cursor:default}
+.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:#0e3a7a}
+.btn-red{background:var(--red);color:#fff}.btn-gold{background:var(--gold);color:#241a00}
+.btn-ghost{background:#eef2f8;color:var(--navy)}.btn-ghost:hover{background:#e2e9f4}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+label.fl{display:block;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin:0 0 5px}
+input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:11px 12px;border:1px solid #cdd6e4;border-radius:10px;background:#fff;color:var(--ink)}
+textarea{min-height:92px;resize:vertical}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#eef2f8;color:var(--navy)}
+.hide{display:none!important}
+.gate h2{margin:2px 0 6px;color:var(--navy)}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.step{flex:1;min-width:150px;background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:12px}
+.step b{color:var(--navy)}
+.stepnum{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:800;margin-right:6px}
+.topbar{position:sticky;top:0;z-index:30;background:rgba(244,246,250,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:0 -14px;padding:10px 14px}
+.whoami{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.whoami .name{font-weight:800;color:var(--navy)}
+.countbadge{background:var(--gold);color:#241a00;font-weight:800;border-radius:999px;padding:3px 11px;font-size:13px}
+.months{display:flex;gap:7px;overflow-x:auto;padding:10px 0 2px;-webkit-overflow-scrolling:touch}
+.mtab{flex:0 0 auto;border:1px solid #cdd6e4;background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
+.mtab.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.monthhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 12px}
+.monthhead h3{margin:0;color:var(--navy);font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.dow{text-align:center;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;padding:2px 0}
+.cell{background:#fff;border:1px solid var(--line);border-radius:9px;min-height:62px;padding:6px 6px 7px;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:3px;transition:.12s}
+.cell.empty{background:transparent;border:0;cursor:default}
+.cell:hover{border-color:var(--navy);box-shadow:var(--shadow)}
+.cell .dn{font-size:13px;font-weight:800;color:var(--ink)}
+.cell.ev{border-color:#c7d2e6}.cell.sun .dn{color:var(--red)}
+.evtags{display:flex;flex-direction:column;gap:2px}
+.evt{font-size:9.5px;font-weight:700;line-height:1.15;padding:2px 4px;border-radius:5px;color:#fff;overflow:hidden;text-overflow:ellipsis}
+.evt.thanks{background:var(--thanks)}.evt.fast{background:var(--fast)}.evt.revival{background:var(--revival)}
+.evt.lead{background:var(--lead);color:#241a00}.evt.workers{background:var(--workers)}.evt.holiday{background:var(--holiday)}
+.evt.prog{background:#eef1f7;color:var(--navy);border:1px solid #d6deec}
+.cell .has{position:absolute;top:5px;right:5px;width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px #fff}
+.cell.done{outline:2px solid var(--gold)}
+.legendgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 18px}
+.legendgrid div{font-size:13px;color:var(--ink)}.legendgrid b{color:var(--navy);display:inline-block;min-width:46px}
+.swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.sw{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--muted)}
+.sw i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.ovl{position:fixed;inset:0;background:rgba(10,20,40,.55);display:grid;place-items:end center;z-index:60}
+.modal{background:#fff;width:100%;max-width:560px;border-radius:16px 16px 0 0;padding:18px 18px 22px;box-shadow:var(--shadow2);max-height:92vh;overflow:auto}
+@media(min-width:640px){.ovl{place-items:center}.modal{border-radius:16px}}
+.modal h3{margin:0 0 2px;color:var(--navy)}
+.scope{font-size:13px;color:var(--muted);margin-bottom:12px}
+.mg{margin:10px 0}.modal .row-end{display:flex;justify-content:flex-end;gap:10px;margin-top:14px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.qb{border:1px solid #cdd6e4;background:#f7f9fc;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:700;color:var(--navy);cursor:pointer}
+.qb.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.obs{border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:11px 12px;margin:9px 0;background:#fff}
+.obs .oh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.obs .os{font-weight:800;color:var(--navy);font-size:14px}
+.obs .ot{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;padding:3px 8px;border-radius:999px;background:#eef2f8;color:var(--navy)}
+.obs .on{margin:6px 0 0;font-size:14px;color:#223}
+.obs .oa{margin-top:8px;display:flex;gap:14px}
+.obs .oa button{background:none;border:0;color:var(--red);font-weight:700;font-size:12px;cursor:pointer;padding:0}
+.obs .oa button.edit{color:var(--navy)}
+.empty-note{color:var(--muted);font-size:14px;text-align:center;padding:16px}
+.sendbox{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:#0d1b2a;color:#e8eef7;border-radius:12px;padding:14px;max-height:300px;overflow:auto;border:1px solid #0a1524}
+.footer{color:var(--muted);font-size:12px;text-align:center;margin-top:26px;line-height:1.6}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:var(--shadow2);z-index:90;opacity:0;transition:.2s;pointer-events:none}
+.toast.show{opacity:1}
+details.key summary{cursor:pointer;font-weight:800;color:var(--navy);font-size:15px}
+.note{background:#fff8e6;border:1px solid #f0d98a;border-radius:10px;padding:10px 12px;font-size:13px;color:#5b4a10;margin-top:10px}
+.sectitle{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:2px 0 8px}
+
+.adminbar{background:var(--navy);color:#fff;padding:14px 16px;border-radius:0 0 14px 14px;margin:0 -14px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.adminbar b{font-size:16px}.adminbar .muted2{color:#aec0e6;font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow)}
+.kpi .n{font-size:26px;font-weight:800;color:var(--navy);line-height:1}
+.kpi .l{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.4px;margin-top:4px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.filters select,.filters input{width:auto;min-width:130px;font-size:13px;padding:8px 10px}
+.gh{font-weight:800;color:var(--navy);font-size:15px;margin:18px 0 6px;border-bottom:2px solid var(--line);padding-bottom:4px}
+.frow{border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:10px 12px;margin:8px 0;background:#fff}
+.frow .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.frow .lbl{font-weight:800;color:var(--navy);font-size:14px}
+.frow .who{font-size:12px;color:var(--muted)}
+.frow .badge{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;padding:3px 8px;border-radius:999px;color:#fff}
+.frow .note{margin:6px 0 0;font-size:14px;color:#223}
+.frow.actioned{opacity:.6;border-left-color:#2E9E5B}.frow.dismissed{opacity:.45;border-left-color:#999}
+.frow .acts{margin-top:8px;display:flex;gap:10px}
+.frow .acts button{background:#eef2f8;border:0;border-radius:7px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--navy);cursor:pointer}
+.frow .acts button.on{background:var(--navy);color:#fff}
+.tabs{display:flex;gap:8px;margin:6px 0 2px}
+.tabs button{border:1px solid #cdd6e4;background:#fff;color:var(--navy);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px;cursor:pointer}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cons{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0}
+.cons .ch{font-weight:800;color:var(--navy);margin-bottom:6px}
+.cons .ci{font-size:13px;margin:4px 0;color:#223}.cons .ci b{color:var(--navy)}
+</style></head><body>
+<div class="wrap">
+ <div id="login" class="card" style="max-width:420px;margin:40px auto">
+   <h2 style="color:var(--navy);margin:0 0 4px">Admin Dashboard</h2>
+   <p style="color:var(--muted);font-size:14px;margin:0 0 14px">GAC Ikeja · 2027 Calendar Review</p>
+   <label class="fl">Passcode</label>
+   <input id="pass" type="password" placeholder="Enter admin passcode" onkeydown="if(event.key==='Enter')doLogin()">
+   <div class="row" style="margin-top:12px"><button class="btn btn-primary" id="loginBtn" onclick="doLogin()">Open dashboard</button></div>
+   <div id="loginErr" style="color:var(--red);font-size:13px;margin-top:10px;display:none">Incorrect passcode.</div>
+ </div>
+ <div id="dash" class="hide">
+   <div class="adminbar"><div><b>2027 Calendar — Feedback</b><div class="muted2">Gospel Apostolic Church · Ikeja Parish</div></div>
+     <div class="row"><button class="btn btn-gold" style="padding:7px 12px" onclick="loadData()">Refresh</button>
+       <button class="btn btn-ghost" style="padding:7px 12px" onclick="exportCSV()">Export CSV</button></div></div>
+   <div class="cards" id="kpis"></div>
+   <div class="tabs"><button id="tabList" class="on" onclick="setView('list')">By month</button>
+     <button id="tabCons" onclick="setView('cons')">Consolidation (by date)</button></div>
+   <div class="filters" id="filters"></div>
+   <div id="content"></div>
+ </div>
+</div>
+<div id="toast" class="toast"></div>
+<script>
+const SUPA_ANON="sb_publishable_i7avc_wY0eRbj6mkz3a9rA_hNTfa7oV", FUNC="https://ijpmlvyjodnofifgcgnc.supabase.co/functions/v1/admin-feedback";
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const TYPECLR={"Keep as scheduled":"#2E9E5B","Reschedule / change date":"#E0A800","Remove this":"#C8102E","Add something here":"#1FA2B8","Timing / clash concern":"#8E7CC3","General comment":"#5b6b82"};
+let PASS="", ALL=[], view='list', f={month:'',type:'',reviewer:'',status:''};
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1900);}
+function esc(s){return(s==null?'':String(s)).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+async function call(payload){const r=await fetch(FUNC,{method:'POST',headers:{'apikey':SUPA_ANON,'Content-Type':'application/json'},body:JSON.stringify(Object.assign({passcode:PASS},payload))});
+ if(r.status===401)throw new Error('unauthorized');if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}
+async function doLogin(){const p=document.getElementById('pass').value.trim();if(!p)return;
+ PASS=p;document.getElementById('loginBtn').disabled=true;document.getElementById('loginErr').style.display='none';
+ try{await loadData();try{sessionStorage.setItem('gac_admin_pass',p);}catch(e){}
+  document.getElementById('login').classList.add('hide');document.getElementById('dash').classList.remove('hide');}
+ catch(e){document.getElementById('loginErr').style.display='block';PASS='';}
+ document.getElementById('loginBtn').disabled=false;}
+async function loadData(){const res=await call({action:'list'});ALL=(res.data||[]);buildFilters();render();}
+function buildFilters(){const revs=[...new Set(ALL.map(r=>r.reviewer_name))].sort();
+ const types=[...new Set(ALL.map(r=>r.change_type))];
+ document.getElementById('filters').innerHTML=
+  selHtml('month','Month',MONTHS.map((m,i)=>[i,m]))+
+  selHtml('type','Change type',types.map(t=>[t,t]))+
+  selHtml('reviewer','Reviewer',revs.map(r=>[r,r]))+
+  selHtml('status','Status',[['new','New'],['actioned','Actioned'],['dismissed','Dismissed']]);
+}
+function selHtml(key,label,opts){let o=`<option value="">All ${label.toLowerCase()}</option>`;
+ opts.forEach(([v,t])=>{o+=`<option value="${esc(v)}">${esc(t)}</option>`;});
+ return `<select onchange="f['${key}']=this.value;render()">${o}</select>`;}
+function filtered(){return ALL.filter(r=>{
+  if(f.month!==''&&String(r.month_index)!==String(f.month))return false;
+  if(f.type&&r.change_type!==f.type)return false;
+  if(f.reviewer&&r.reviewer_name!==f.reviewer)return false;
+  if(f.status&&(r.status||'new')!==f.status)return false;return true;});}
+function kpis(){const rows=filtered();const revs=new Set(rows.map(r=>r.reviewer_name));
+ const neu=rows.filter(r=>(r.status||'new')==='new').length;
+ const clash=rows.filter(r=>r.change_type==='Timing / clash concern').length;
+ document.getElementById('kpis').innerHTML=
+  kpi(rows.length,'Observations')+kpi(revs.size,'Reviewers')+kpi(neu,'Unresolved')+kpi(clash,'Clash flags');}
+function kpi(n,l){return `<div class="kpi"><div class="n">${n}</div><div class="l">${l}</div></div>`;}
+function setView(v){view=v;document.getElementById('tabList').classList.toggle('on',v==='list');
+ document.getElementById('tabCons').classList.toggle('on',v==='cons');render();}
+function render(){kpis();const rows=filtered();const el=document.getElementById('content');
+ if(!rows.length){el.innerHTML='<div class="empty-note">No feedback matches these filters yet.</div>';return;}
+ if(view==='cons'){renderCons(rows,el);return;}
+ let html='';const byMonth={};const gen=[];
+ rows.forEach(r=>{if(r.scope==='general'||r.month_index==null){gen.push(r);}else{(byMonth[r.month_index]=byMonth[r.month_index]||[]).push(r);}});
+ Object.keys(byMonth).map(Number).sort((a,b)=>a-b).forEach(mi=>{
+  html+=`<div class="gh">${MONTHS[mi]} <span style="color:var(--muted);font-weight:600">(${byMonth[mi].length})</span></div>`;
+  byMonth[mi].sort((a,b)=>(a.day||0)-(b.day||0)).forEach(r=>html+=frow(r));});
+ if(gen.length){html+=`<div class="gh">General &amp; whole-calendar (${gen.length})</div>`;gen.forEach(r=>html+=frow(r));}
+ el.innerHTML=html;}
+function frow(r){const st=r.status||'new';const clr=TYPECLR[r.change_type]||'#5b6b82';
+ return `<div class="frow ${st}"><div class="top"><span class="lbl">${esc(r.label||'')}</span>
+   <span class="badge" style="background:${clr}">${esc(r.change_type||'')}</span></div>
+   <div class="who">${esc(r.reviewer_name)}${r.reviewer_role?(' · '+esc(r.reviewer_role)):''} · ${new Date(r.created_at).toLocaleDateString('en-GB')}</div>
+   <p class="note">${esc(r.note)}</p>
+   <div class="acts"><button class="${st==='actioned'?'on':''}" onclick="setStatus('${r.id}','${st==='actioned'?'new':'actioned'}')">Actioned</button>
+    <button class="${st==='dismissed'?'on':''}" onclick="setStatus('${r.id}','${st==='dismissed'?'new':'dismissed'}')">Dismiss</button></div></div>`;}
+function renderCons(rows,el){const g={};rows.forEach(r=>{const k=r.label||'(general)';(g[k]=g[k]||[]).push(r);});
+ const keys=Object.keys(g).sort((a,b)=>{const A=g[a][0],B=g[b][0];return (A.month_index??99)-(B.month_index??99)||(A.day||0)-(B.day||0);});
+ let html='';keys.forEach(k=>{const items=g[k];
+  html+=`<div class="cons"><div class="ch">${esc(k)} <span style="color:var(--muted);font-weight:600">· ${items.length} comment${items.length>1?'s':''}</span></div>`;
+  items.forEach(r=>{const clr=TYPECLR[r.change_type]||'#5b6b82';
+   html+=`<div class="ci"><b>${esc(r.reviewer_name)}</b> <span class="badge" style="background:${clr};font-size:10px;padding:2px 7px">${esc(r.change_type)}</span><br>${esc(r.note)}</div>`;});
+  html+='</div>';});el.innerHTML=html;}
+async function setStatus(id,status){try{await call({action:'update',id:id,status:status});
+  const r=ALL.find(x=>x.id===id);if(r)r.status=status;render();toast('Updated');}catch(e){toast('Update failed');}}
+function exportCSV(){const rows=filtered();const cols=['reviewer_name','reviewer_role','scope','month','day','label','change_type','note','status','submitted_at'];
+ const lines=[cols.join(',')];rows.forEach(r=>{const vals=[r.reviewer_name,r.reviewer_role,r.scope,(r.month_index==null?'':MONTHS[r.month_index]),(r.day==null?'':r.day),r.label,r.change_type,r.note,(r.status||'new'),r.created_at];
+  lines.push(vals.map(v=>{v=(v==null?'':String(v));return '"'+v.replace(/"/g,'""')+'"';}).join(','));});
+ const blob=new Blob([lines.join('\n')],{type:'text/csv'});const u=URL.createObjectURL(blob);const a=document.createElement('a');
+ a.href=u;a.download='GAC_Ikeja_2027_feedback.csv';document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(u);toast('CSV downloaded');}
+// auto-login if passcode stored this session
+try{const sp=sessionStorage.getItem('gac_admin_pass');if(sp){document.getElementById('pass').value=sp;doLogin();}}catch(e){}
+</script></body></html>
