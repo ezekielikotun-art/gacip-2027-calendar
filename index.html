@@ -1,259 +1,424 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en"><head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>GAC Ikeja 2027 Events Calendar — Pastorate Review</title>
+<title>GAC Ikeja — 2027 Events Calendar · Pastorate Review</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0B2A5B;--navy2:#102a4c;--ink:#0d1b2a;--red:#C8102E;--gold:#E0A800;--paper:#f4f6fa;--card:#fff;--line:#e3e8f0;--muted:#5b6b82;--thanks:#0B2A5B;--fast:#2E9E5B;--revival:#8E7CC3;--lead:#E0A800;--workers:#E86FA0;--holiday:#1FA2B8;--victory:#E8702A;--prog:#C79A4A;--shadow:0 2px 10px rgba(16,42,76,.08);--shadow2:0 10px 30px rgba(16,42,76,.18);}
-*{box-sizing:border-box}html,body{margin:0;padding:0}
-body{font-family:'Aptos','Avenir Next',Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+:root{
+ --navy:#0B2A5B;--navy2:#123a7d;--ink:#17202e;--muted:#64708a;--red:#C8102E;--gold:#C2962F;
+ --paper:#eef1f6;--paper2:#f6f8fb;--card:#ffffff;--line:#e5e9f1;--line2:#eef1f6;
+ --th:#0B2A5B;--fa:#2E9E5B;--re:#8E7CC3;--le:#E0A800;--wo:#E86FA0;--ho:#1FA2B8;--vi:#E8702A;--pr:#8a93a6;
+ --sh1:0 1px 2px rgba(16,32,64,.06),0 6px 20px rgba(16,32,64,.06);
+ --sh2:0 10px 40px rgba(11,42,91,.22);
+ --r:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:96px}
 img{max-width:100%;display:block}
-.wrap{max-width:1040px;margin:0 auto;padding:0 14px 60px}
-.banner{max-width:1040px;margin:14px auto 0;padding:0 14px}
-.banner img{width:100%;border-radius:14px;box-shadow:var(--shadow);border:1px solid var(--line)}
-.hero{margin:14px -14px 0;padding:22px 18px 20px;background:linear-gradient(135deg,#0B2A5B 0%,#143a7a 100%);color:#fff;border-radius:0 0 16px 16px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:rgba(224,168,0,.18)}
-.hero:after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:linear-gradient(90deg,var(--gold),var(--red))}
-.hid{font-size:13px;font-weight:800;letter-spacing:1px}.hid span{color:#bcd0f2;font-weight:700}
-.htag{font-size:12px;font-style:italic;color:#cfe0ff;margin-top:2px}
-.hbig{font-size:clamp(22px,6vw,34px);font-weight:900;letter-spacing:1px;margin-top:10px}
-.hbig b{color:var(--gold)}
-.title{margin:16px 0 4px;font-size:clamp(20px,4.4vw,30px);font-weight:800;color:var(--navy);letter-spacing:-.2px}
-.sub{color:var(--muted);font-size:14px;margin-bottom:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:16px;margin:14px 0}
-.btn{appearance:none;border:0;border-radius:10px;padding:11px 16px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;transition:.15s}
-.btn:active{transform:translateY(1px)}.btn:disabled{opacity:.6;cursor:default}
-.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:#0e3a7a}
-.btn-red{background:var(--red);color:#fff}.btn-gold{background:var(--gold);color:#241a00}
-.btn-ghost{background:#eef2f8;color:var(--navy)}.btn-ghost:hover{background:#e2e9f4}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-label.fl{display:block;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin:0 0 5px}
-input,select,textarea{width:100%;font-family:inherit;font-size:15px;padding:11px 12px;border:1px solid #cdd6e4;border-radius:10px;background:#fff;color:var(--ink)}
-textarea{min-height:92px;resize:vertical}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#eef2f8;color:var(--navy)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.01em;margin:0}
+.serif{font-family:'Fraunces',Georgia,serif}
+button{font-family:inherit;cursor:pointer;border:0;background:none}
 .hide{display:none!important}
-.gate h2{margin:2px 0 6px;color:var(--navy)}
-.steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
-.step{flex:1;min-width:150px;background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:12px}
-.step b{color:var(--navy)}
-.stepnum{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:800;margin-right:6px}
-.topbar{position:sticky;top:0;z-index:30;background:rgba(244,246,250,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:0 -14px;padding:10px 14px}
-.whoami{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.whoami .name{font-weight:800;color:var(--navy)}
-.countbadge{background:var(--gold);color:#241a00;font-weight:800;border-radius:999px;padding:3px 11px;font-size:13px}
-.months{display:flex;gap:7px;overflow-x:auto;padding:10px 0 2px;-webkit-overflow-scrolling:touch}
-.mtab{flex:0 0 auto;border:1px solid #cdd6e4;background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
-.mtab.active{background:var(--navy);color:#fff;border-color:var(--navy)}
-.monthhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 12px}
-.monthhead h3{margin:0;color:var(--navy);font-size:20px}
-.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
-.dow{text-align:center;font-size:11px;font-weight:800;color:var(--muted);text-transform:uppercase;padding:2px 0}
-.cell{background:#fff;border:1px solid var(--line);border-radius:9px;min-height:62px;padding:6px 6px 7px;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:3px;transition:.12s}
-.cell.empty{background:transparent;border:0;cursor:default}
-.cell:hover{border-color:var(--navy);box-shadow:var(--shadow)}
-.cell .dn{font-size:13px;font-weight:800;color:var(--ink)}
-.cell.ev{border-color:#c7d2e6}.cell.sun .dn{color:var(--red)}
-.evtags{display:flex;flex-direction:column;gap:2px}
-.evt{font-size:9.5px;font-weight:700;line-height:1.15;padding:2px 4px;border-radius:5px;color:#fff;overflow:hidden;text-overflow:ellipsis}
-.evt.thanks{background:var(--thanks)}.evt.fast{background:var(--fast)}.evt.revival{background:var(--revival)}
-.evt.lead{background:var(--lead);color:#241a00}.evt.workers{background:var(--workers)}.evt.holiday{background:var(--holiday)}.evt.victory{background:var(--victory)}
-.evt.prog{background:#eef1f7;color:var(--navy);border:1px solid #d6deec}
-.cell .has{position:absolute;top:5px;right:5px;width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px #fff}
-.cell.done{outline:2px solid var(--gold)}
-.legendgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 18px}
-.legendgrid div{font-size:13px;color:var(--ink)}.legendgrid b{color:var(--navy);display:inline-block;min-width:46px}
-.swatches{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.sw{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--muted)}
-.sw i{width:14px;height:14px;border-radius:4px;display:inline-block}
-.ovl{position:fixed;inset:0;background:rgba(10,20,40,.55);display:grid;place-items:end center;z-index:60}
-.modal{background:#fff;width:100%;max-width:560px;border-radius:16px 16px 0 0;padding:18px 18px 22px;box-shadow:var(--shadow2);max-height:92vh;overflow:auto}
-@media(min-width:640px){.ovl{place-items:center}.modal{border-radius:16px}}
-.modal h3{margin:0 0 2px;color:var(--navy)}
-.scope{font-size:13px;color:var(--muted);margin-bottom:12px}
-.mg{margin:10px 0}.modal .row-end{display:flex;justify-content:flex-end;gap:10px;margin-top:14px}
-.quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
-.qb{border:1px solid #cdd6e4;background:#f7f9fc;border-radius:8px;padding:6px 10px;font-size:12px;font-weight:700;color:var(--navy);cursor:pointer}
-.qb.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.obs{border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:11px 12px;margin:9px 0;background:#fff}
-.obs .oh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.obs .os{font-weight:800;color:var(--navy);font-size:14px}
-.obs .ot{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;padding:3px 8px;border-radius:999px;background:#eef2f8;color:var(--navy)}
-.obs .on{margin:6px 0 0;font-size:14px;color:#223}
-.obs .oa{margin-top:8px;display:flex;gap:14px}
-.obs .oa button{background:none;border:0;color:var(--red);font-weight:700;font-size:12px;cursor:pointer;padding:0}
-.obs .oa button.edit{color:var(--navy)}
-.empty-note{color:var(--muted);font-size:14px;text-align:center;padding:16px}
-.sendbox{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:#0d1b2a;color:#e8eef7;border-radius:12px;padding:14px;max-height:300px;overflow:auto;border:1px solid #0a1524}
-.footer{color:var(--muted);font-size:12px;text-align:center;margin-top:26px;line-height:1.6}
-.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:var(--shadow2);z-index:90;opacity:0;transition:.2s;pointer-events:none}
-.toast.show{opacity:1}
-details.key summary{cursor:pointer;font-weight:800;color:var(--navy);font-size:15px}
-.note{background:#fff8e6;border:1px solid #f0d98a;border-radius:10px;padding:10px 12px;font-size:13px;color:#5b4a10;margin-top:10px}
-.sectitle{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);margin:2px 0 8px}
-</style></head><body>
-<div class="hero"><div class="hid">GOSPEL APOSTOLIC CHURCH <span>· IKEJA PARISH</span></div>
- <div class="htag">raising ambassadors for Christ</div>
- <div class="hbig">EVENTS CALENDAR <b>2027</b></div></div>
+
+/* banner */
+.bannerwrap{max-width:860px;margin:16px auto 0;padding:0 16px}
+.banner{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh1);overflow:hidden;position:relative}
+.banner:before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--navy),var(--gold) 55%,var(--red))}
+.banner img{width:100%;padding:10px 8px 6px}
+
+/* intro */
+.lead{padding:22px 0 4px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.eyebrow:before{content:"";width:26px;height:2px;background:var(--gold);border-radius:2px}
+.lead h1{font-size:clamp(28px,6.6vw,42px);line-height:1.05;color:var(--navy);margin:10px 0 8px}
+.lead h1 em{font-style:italic;color:var(--red)}
+.lead p{color:var(--muted);font-size:15.5px;max-width:52ch;margin:0}
+
+/* card */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh1);padding:20px}
+.sect{margin:20px 0}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* gate */
+.steps{display:grid;grid-template-columns:1fr;gap:10px;margin:14px 0 4px}
+@media(min-width:620px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{display:flex;gap:12px;align-items:flex-start;background:var(--paper2);border:1px solid var(--line2);border-radius:12px;padding:13px 14px}
+.step b{display:block;color:var(--navy);font-weight:700;font-size:14px}
+.step span{font-size:13px;color:var(--muted)}
+.step i{flex:0 0 28px;height:28px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-style:normal;font-size:14px}
+.field{margin-top:14px}
+label.fl{display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin:0 0 6px}
+input,textarea,select{width:100%;font-family:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #d4dbe8;border-radius:12px;padding:13px 14px;transition:border-color .15s,box-shadow .15s}
+input:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 4px rgba(11,42,91,.08)}
+textarea{min-height:110px;resize:vertical;line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:560px){.grid2{grid-template-columns:1fr 1fr}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;padding:13px 20px;font-weight:700;font-size:15px;transition:.15s;border:1.5px solid transparent}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--navy);color:#fff;box-shadow:0 6px 18px rgba(11,42,91,.22)}
+.btn-primary:hover{background:var(--navy2)}
+.btn-gold{background:var(--gold);color:#201700}
+.btn-ghost{background:#fff;border-color:#d4dbe8;color:var(--navy)}
+.btn-ghost:hover{background:var(--paper2)}
+.btn-lg{padding:15px 24px;font-size:16px}
+.btn:disabled{opacity:.55}
+
+/* month bar */
+.mbar{position:sticky;top:0;z-index:40;background:rgba(238,241,246,.86);backdrop-filter:saturate(1.3) blur(10px);border-bottom:1px solid var(--line);margin:0 -16px;padding:12px 16px 8px}
+.who{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-bottom:10px}
+.who b{color:var(--navy);font-weight:700}
+.who a{color:var(--muted);text-decoration:underline;cursor:pointer}
+.mnav{display:flex;align-items:center;gap:12px}
+.mnav .arw{width:40px;height:40px;border-radius:12px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;color:var(--navy);font-size:18px;box-shadow:var(--sh1)}
+.mnav .arw:hover{background:var(--paper2)}
+.mnow{flex:1;text-align:center}
+.mnow .mn{font-family:'Fraunces',serif;font-weight:600;font-size:23px;color:var(--navy);line-height:1}
+.mnow .yr{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.mstrip{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.mstrip::-webkit-scrollbar{display:none}
+.mpill{flex:0 0 auto;border:1px solid #d4dbe8;background:#fff;color:var(--navy);border-radius:999px;padding:7px 13px;font-weight:600;font-size:12.5px;white-space:nowrap}
+.mpill.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.mpill.has:after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--gold);margin-left:6px;vertical-align:middle}
+.mpill.on.has:after{background:#ffd56b}
+
+/* view toggle */
+.vtoggle{display:inline-flex;background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+.vtoggle button{font-size:12.5px;font-weight:700;color:var(--muted);padding:6px 12px;border-radius:8px}
+.vtoggle button.on{background:#fff;color:var(--navy);box-shadow:var(--sh1)}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.dow{text-align:center;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;padding-bottom:2px}
+.cell{background:#fff;border:1px solid var(--line);border-radius:10px;min-height:54px;padding:6px 5px;position:relative;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:.12s}
+.cell.empty{background:transparent;border:0;cursor:default;min-height:0}
+.cell:not(.empty):hover{border-color:var(--navy);box-shadow:var(--sh1)}
+.cell .d{font-size:12.5px;font-weight:700;color:var(--ink)}
+.cell.sun .d{color:var(--red)}
+.cell.done{outline:2px solid var(--gold);outline-offset:-1px}
+.cell .dot{position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 2px #fff}
+.dots{display:flex;flex-wrap:wrap;gap:3px;margin-top:auto}
+.dots i{width:7px;height:7px;border-radius:50%}
+@media(min-width:620px){.cell{min-height:70px}.cell .d{font-size:14px}}
+
+/* event list */
+.evlist{display:flex;flex-direction:column;gap:9px}
+.evrow{display:flex;gap:13px;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 13px;cursor:pointer;transition:.14s;position:relative;overflow:hidden}
+.evrow:hover{border-color:#c9d3e6;box-shadow:var(--sh1);transform:translateY(-1px)}
+.evrow:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--acc,#8a93a6)}
+.evdate{flex:0 0 52px;text-align:center}
+.evdate .dd{font-family:'Fraunces',serif;font-weight:600;font-size:26px;color:var(--navy);line-height:1}
+.evdate .dw{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.evbody{flex:1;min-width:0}
+.evname{font-weight:700;font-size:15px;color:var(--ink);line-height:1.25}
+.evtags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.tag{font-size:10.5px;font-weight:800;letter-spacing:.03em;padding:3px 8px;border-radius:999px;color:#fff}
+.tag.pr{background:#eef1f6;color:var(--navy);border:1px solid #dde3ee}
+.evnote{margin-top:9px;background:#fcf6e4;border:1px solid #f0e2b4;border-radius:9px;padding:7px 10px;font-size:13px;color:#5b4a10}
+.evnote b{font-weight:800}
+.evadd{flex:0 0 auto;align-self:center;color:var(--navy);font-size:13px;font-weight:700;display:flex;align-items:center;gap:5px;white-space:nowrap}
+.evrow.done .evadd{color:var(--fa)}
+.chip-done{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--fa);color:#fff;font-size:13px;font-weight:800}
+
+.emptyday{text-align:center;color:var(--muted);font-size:13.5px;padding:10px}
+.addother{margin-top:12px;display:flex;gap:9px;flex-wrap:wrap}
+
+/* legend */
+.legband{display:flex;flex-wrap:wrap;gap:8px}
+.lg{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--muted);background:var(--paper2);border:1px solid var(--line2);border-radius:999px;padding:5px 11px}
+.lg i{width:11px;height:11px;border-radius:3px}
+details.key summary{cursor:pointer;font-weight:700;color:var(--navy);list-style:none;display:flex;align-items:center;justify-content:space-between}
+details.key summary::-webkit-details-marker{display:none}
+details.key summary:after{content:"＋";color:var(--gold);font-weight:800}
+details.key[open] summary:after{content:"−"}
+.keygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:4px 18px;margin-top:14px}
+.keygrid div{font-size:13px;color:var(--ink)}.keygrid b{color:var(--navy);display:inline-block;min-width:44px}
+
+/* action bar */
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(238,241,246,0),rgba(238,241,246,.9) 32%)}
+.actioninner{max-width:860px;margin:0 auto;background:var(--navy);color:#fff;border-radius:16px;box-shadow:var(--sh2);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px 12px 18px}
+.actioninner .cnt{font-size:14px}
+.actioninner .cnt b{font-family:'Fraunces',serif;font-size:20px;font-weight:600}
+.actioninner .cnt span{color:#aec4e8;display:block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.actioninner .btn-gold{box-shadow:none}
+
+/* sheet */
+.ovl{position:fixed;inset:0;z-index:60;background:rgba(10,20,40,.5);backdrop-filter:blur(2px);display:flex;align-items:flex-end;justify-content:center;opacity:0;transition:opacity .2s}
+.ovl.show{opacity:1}
+@media(min-width:620px){.ovl{align-items:center}}
+.sheet{background:#fff;width:100%;max-width:560px;border-radius:22px 22px 0 0;box-shadow:var(--sh2);max-height:92vh;overflow:auto;transform:translateY(16px);transition:transform .22s;padding:8px 20px 24px}
+.ovl.show .sheet{transform:none}
+@media(min-width:620px){.sheet{border-radius:22px;margin:0 16px}}
+.handle{width:40px;height:4px;border-radius:999px;background:#d7deea;margin:8px auto 10px}
+.sheet h3{font-size:22px;color:var(--navy)}
+.sheet .scope{font-size:13.5px;color:var(--muted);margin:3px 0 16px}
+.sheet .scope b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{border:1.5px solid #d4dbe8;background:#fff;border-radius:11px;padding:9px 13px;font-size:13px;font-weight:700;color:var(--navy)}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sheetfoot{display:flex;gap:10px;margin-top:18px}
+.sheetfoot .btn{flex:1}
+
+/* review sheet rows */
+.rev{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.revrow{border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:12px;padding:12px 13px}
+.revrow .rh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.revrow .rs{font-weight:700;color:var(--navy);font-size:14px}
+.revrow .rt{font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding:3px 8px;border-radius:999px;background:#eef2f8;color:var(--navy)}
+.revrow p{margin:7px 0 0;font-size:14px;color:#223}
+.revrow .ra{margin-top:9px;display:flex;gap:16px}
+.revrow .ra button{color:var(--red);font-weight:700;font-size:12.5px}
+.revrow .ra button.e{color:var(--navy)}
+.empty-note{text-align:center;color:var(--muted);font-size:14px;padding:18px}
+
+.thanks{text-align:center;padding:14px 6px}
+.thanks .big{width:64px;height:64px;border-radius:50%;background:var(--fa);color:#fff;display:grid;place-items:center;font-size:32px;margin:0 auto 14px;box-shadow:0 10px 24px rgba(46,158,91,.35)}
+.thanks h3{font-size:24px}
+.thanks p{color:var(--muted);margin:8px auto 18px;max-width:34ch}
+
+.footer{text-align:center;color:var(--muted);font-size:12.5px;line-height:1.7;margin:26px 0 6px}
+.footer b{color:var(--navy)}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%) translateY(8px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:var(--sh2);z-index:90;opacity:0;transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%)}
+</style></head>
+<body>
+
+<div class="bannerwrap"><div class="banner"><img src="banner.jpg" alt="Gospel Apostolic Church, Ikeja Parish — 2027 Events Calendar"></div></div>
+
 <div class="wrap">
- <div class="title">2027 Events Calendar — Pastorate Review</div>
- <div class="sub">Review the draft calendar, flag your observations on any date, then submit them for consolidation before final production.</div>
- <div id="gate" class="card gate">
-   <h2>Welcome</h2>
-   <p style="margin:2px 0 4px;color:#223">This is the <b>draft</b> 2027 calendar for Gospel Apostolic Church, Ikeja Parish. Please go through it and note anything that should change before we print.</p>
-   <div class="steps">
-     <div class="step"><span class="stepnum">1</span><b>Browse</b> each month and tap any date to comment.</div>
-     <div class="step"><span class="stepnum">2</span><b>Flag</b> clashes, timing, additions or removals.</div>
-     <div class="step"><span class="stepnum">3</span><b>Submit</b> your observations for consolidation.</div>
-   </div>
-   <div class="row" style="margin-top:16px">
-     <div style="flex:1;min-width:200px"><label class="fl">Your name</label><input id="gName" placeholder="e.g. Pastor John Adeyemi"></div>
-     <div style="flex:1;min-width:200px"><label class="fl">Role / Department</label><input id="gRole" placeholder="e.g. Pastorate / Men of Valour / Choir"></div>
-   </div>
-   <div class="row" style="margin-top:14px"><button class="btn btn-primary" onclick="startReview()">Start review &rarr;</button></div>
+ <div class="lead">
+   <span class="eyebrow">Pastorate Review</span>
+   <h1>2027 Events Calendar<br><em>before we print</em></h1>
+   <p>Go through the draft year, flag anything that should change on any date, and submit your observations for consolidation.</p>
  </div>
- <div id="app" class="hide">
-   <div class="topbar">
-     <div class="whoami">
-       <div>Reviewing as <span class="name" id="who"></span> · <a href="#" onclick="editIdentity(event)" style="color:var(--muted);font-size:13px">change</a></div>
-       <div class="row"><span class="countbadge"><span id="cnt">0</span> to submit</span>
-       <button class="btn btn-gold" onclick="openSubmit()" style="padding:7px 13px">Submit feedback</button></div>
-     </div>
-     <div class="row" style="margin-top:8px">
-       <button class="btn btn-ghost" style="padding:8px 12px" onclick="openGeneral()">+ General comment on the whole calendar</button>
-     </div>
-     <div class="months" id="months"></div>
+
+ <!-- GATE -->
+ <div id="gate" class="card sect">
+   <div class="steps">
+     <div class="step"><i>1</i><div><b>Browse</b><span>Each month, tap any date.</span></div></div>
+     <div class="step"><i>2</i><div><b>Flag</b><span>Clashes, moves, additions.</span></div></div>
+     <div class="step"><i>3</i><div><b>Submit</b><span>Send for consolidation.</span></div></div>
    </div>
-   <div class="card">
-     <div class="monthhead"><h3 id="mTitle">January</h3>
-       <button class="btn btn-ghost" style="padding:8px 12px" onclick="openMonth()">Comment on this month</button></div>
+   <div class="grid2" style="margin-top:16px">
+     <div class="field" style="margin-top:0"><label class="fl">Your name</label><input id="gName" placeholder="e.g. Pastor John Adeyemi" autocomplete="name"></div>
+     <div class="field" style="margin-top:0"><label class="fl">Role / Department</label><input id="gRole" placeholder="e.g. Pastorate · Men of Valour · Choir"></div>
+   </div>
+   <div style="margin-top:18px"><button class="btn btn-primary btn-lg" onclick="startReview()">Start review &nbsp;&rarr;</button></div>
+ </div>
+
+ <!-- APP -->
+ <div id="app" class="hide">
+   <div class="mbar">
+     <div class="who"><div>Reviewing as <b id="who"></b></div><a onclick="editIdentity(event)">change</a></div>
+     <div class="mnav">
+       <button class="arw" onclick="stepMonth(-1)" aria-label="Previous month">&#8249;</button>
+       <div class="mnow"><div class="mn" id="mName">January</div><div class="yr">2027</div></div>
+       <button class="arw" onclick="stepMonth(1)" aria-label="Next month">&#8250;</button>
+     </div>
+     <div class="mstrip" id="mstrip"></div>
+   </div>
+
+   <div class="sect" style="display:flex;align-items:center;justify-content:space-between;gap:10px">
+     <div class="kicker">Programmes this month</div>
+     <div class="vtoggle"><button id="tList" class="on" onclick="setView('list')">List</button><button id="tGrid" onclick="setView('grid')">Grid</button></div>
+   </div>
+
+   <div id="gridView" class="card sect hide" style="padding:14px">
      <div class="grid" id="dow"></div>
      <div class="grid" id="cal" style="margin-top:6px"></div>
-     <div class="swatches">
-       <span class="sw"><i style="background:var(--thanks)"></i>Thanksgiving</span>
-       <span class="sw"><i style="background:var(--fast)"></i>Fasting &amp; Prayer</span>
-       <span class="sw"><i style="background:var(--revival)"></i>New Birth Revival</span>
-       <span class="sw"><i style="background:var(--lead)"></i>Leadership Academy</span>
-       <span class="sw"><i style="background:var(--workers)"></i>Workers Retreat</span>
-       <span class="sw"><i style="background:var(--victory)"></i>Hour of Victory</span>
-       <span class="sw"><i style="background:var(--holiday)"></i>National / civic</span>
-       <span class="sw"><i style="background:#eef1f7;border:1px solid #d6deec"></i>Other programmes</span>
+   </div>
+
+   <div id="listView" class="sect">
+     <div class="evlist" id="evlist"></div>
+     <div class="addother">
+       <button class="btn btn-ghost" onclick="openOther()">+ Comment on another day</button>
+       <button class="btn btn-ghost" onclick="openMonth()">+ On this month</button>
      </div>
    </div>
-   <div class="card"><details class="key"><summary>Programme key — tap to view all abbreviations</summary>
-       <div class="legendgrid" id="legend" style="margin-top:12px"></div></details></div>
-   <div class="card"><div class="sectitle">Your observations (not yet submitted)</div><div id="obsList"></div></div>
-   <div class="footer">Gospel Apostolic Church · Ikeja Parish — raising ambassadors for Christ<br>
-     Draft 2027 calendar for review only. Your observations are kept on this device until you submit them.</div>
+
+   <div class="card sect">
+     <details class="key"><summary>Programme key &amp; colours</summary>
+       <div class="legband" style="margin-top:14px">
+         <span class="lg"><i style="background:var(--th)"></i>Thanksgiving</span>
+         <span class="lg"><i style="background:var(--fa)"></i>Fasting &amp; Prayer</span>
+         <span class="lg"><i style="background:var(--re)"></i>New Birth Revival</span>
+         <span class="lg"><i style="background:var(--le)"></i>Leadership Academy</span>
+         <span class="lg"><i style="background:var(--wo)"></i>Workers Retreat</span>
+         <span class="lg"><i style="background:var(--vi)"></i>Hour of Victory</span>
+         <span class="lg"><i style="background:var(--ho)"></i>National / civic</span>
+         <span class="lg"><i style="background:#eef1f6;border:1px solid #dde3ee"></i>Other programmes</span>
+       </div>
+       <div class="keygrid" id="keygrid"></div>
+     </details>
+   </div>
+
+   <div style="margin:14px 0 2px"><button class="btn btn-ghost" style="width:100%;color:var(--muted)" onclick="openGeneral()">General comment on the whole calendar</button></div>
+
+   <div class="footer"><b>Gospel Apostolic Church · Ikeja Parish</b><br>Raising ambassadors for Christ · Draft for review only<br>Your observations stay on this device until you submit.</div>
  </div>
 </div>
-<div id="ovl" class="ovl hide"><div class="modal">
-   <h3 id="mdTitle">Add observation</h3>
-   <div class="scope" id="mdScope"></div>
-   <div class="mg"><label class="fl">What kind of change?</label><div class="quick" id="qtypes"></div></div>
-   <div class="mg"><label class="fl">Your observation</label>
-     <textarea id="mdNote" placeholder="Describe what should change and why (e.g. 'Men of Valour clashes with Daughters of Zion — split into two Sundays')."></textarea></div>
-   <div class="row-end"><button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
-     <button class="btn btn-primary" id="mdSave" onclick="saveObs()">Save observation</button></div>
+
+<!-- ACTION BAR -->
+<div id="actionbar" class="actionbar hide"><div class="actioninner">
+  <div class="cnt"><b id="cnt">0</b> <span>observations ready</span></div>
+  <button class="btn btn-gold" onclick="openReview()">Review &amp; send</button>
 </div></div>
-<div id="ovl2" class="ovl hide"><div class="modal">
-   <div id="submitView">
-     <h3>Submit your feedback</h3>
-     <div class="scope">Send your observations to the calendar coordinator. You can come back and add more any time.</div>
-     <div class="sendbox" id="sendText"></div>
-     <div class="row" style="margin-top:14px">
-       <button class="btn btn-primary" id="submitBtn" onclick="submitFeedback()">Submit my feedback</button>
-       <button class="btn btn-ghost" onclick="closeSubmit()">Cancel</button></div>
-     <div class="note" id="emptyWarn" style="display:none">You haven't added any observations yet. Tap any date to add one.</div>
-   </div>
-   <div id="thanksView" class="hide" style="text-align:center;padding:6px">
-     <div style="font-size:42px;line-height:1">&#10003;</div>
-     <h3 style="color:var(--navy)">Thank you</h3>
-     <p id="thanksMsg" style="color:#223;margin:6px 0 14px"></p>
-     <button class="btn btn-primary" onclick="closeSubmit()">Done</button>
-   </div>
+
+<!-- COMMENT SHEET -->
+<div id="ovl" class="ovl hide"><div class="sheet">
+  <div class="handle"></div>
+  <h3 id="shTitle">Add observation</h3>
+  <div class="scope" id="shScope"></div>
+  <label class="fl">What kind of change?</label>
+  <div class="chips" id="chips"></div>
+  <div class="field"><label class="fl">Your observation</label>
+    <textarea id="shNote" placeholder="Describe what should change and why — e.g. &quot;Men of Valour clashes with Daughters of Zion; split into two Sundays.&quot;"></textarea></div>
+  <div class="sheetfoot"><button class="btn btn-ghost" onclick="closeSheet()">Cancel</button><button class="btn btn-primary" id="shSave" onclick="saveObs()">Save observation</button></div>
 </div></div>
+
+<!-- REVIEW SHEET -->
+<div id="ovl2" class="ovl hide"><div class="sheet">
+  <div class="handle"></div>
+  <div id="revMain">
+    <h3>Review &amp; send</h3>
+    <div class="scope">Check your observations, then send them to the calendar coordinator. You can come back and add more any time.</div>
+    <div class="rev" id="revList"></div>
+    <div class="sheetfoot"><button class="btn btn-ghost" onclick="closeReview()">Keep reviewing</button><button class="btn btn-primary" id="submitBtn" onclick="submitFeedback()">Submit my feedback</button></div>
+  </div>
+  <div id="revThanks" class="thanks hide">
+    <div class="big">&#10003;</div>
+    <h3 class="serif" style="color:var(--navy)">Thank you</h3>
+    <p id="thanksMsg"></p>
+    <button class="btn btn-primary btn-lg" onclick="closeReview()">Done</button>
+  </div>
+</div></div>
+
 <div id="toast" class="toast"></div>
+
 <script>
 const SUPA_URL="https://ijpmlvyjodnofifgcgnc.supabase.co", SUPA_ANON="sb_publishable_i7avc_wY0eRbj6mkz3a9rA_hNTfa7oV";
-const DATA={"JANUARY":[{"day":1,"wd":"Friday","codes":["NYD"]},{"day":2,"wd":"Saturday","codes":[]},{"day":3,"wd":"Sunday","codes":["TS"]},{"day":4,"wd":"Monday","codes":["F&P"]},{"day":5,"wd":"Tuesday","codes":["F&P"]},{"day":6,"wd":"Wednesday","codes":["F&P"]},{"day":7,"wd":"Thursday","codes":["F&P"]},{"day":8,"wd":"Friday","codes":["F&P"]},{"day":9,"wd":"Saturday","codes":["SWD"]},{"day":10,"wd":"Sunday","codes":["ANN"]},{"day":11,"wd":"Monday","codes":[]},{"day":12,"wd":"Tuesday","codes":["MH"]},{"day":13,"wd":"Wednesday","codes":["BS"]},{"day":14,"wd":"Thursday","codes":[]},{"day":15,"wd":"Friday","codes":[]},{"day":16,"wd":"Saturday","codes":["ELEC"]},{"day":17,"wd":"Sunday","codes":["MP"]},{"day":18,"wd":"Monday","codes":[]},{"day":19,"wd":"Tuesday","codes":["MH"]},{"day":20,"wd":"Wednesday","codes":["BS"]},{"day":21,"wd":"Thursday","codes":[]},{"day":22,"wd":"Friday","codes":[]},{"day":23,"wd":"Saturday","codes":[]},{"day":24,"wd":"Sunday","codes":["CS"]},{"day":25,"wd":"Monday","codes":[]},{"day":26,"wd":"Tuesday","codes":["MH"]},{"day":27,"wd":"Wednesday","codes":["BS"]},{"day":28,"wd":"Thursday","codes":[]},{"day":29,"wd":"Friday","codes":[]},{"day":30,"wd":"Saturday","codes":[]},{"day":31,"wd":"Sunday","codes":["CS","EVG"]}],"FEBRUARY":[{"day":1,"wd":"Monday","codes":["NBR"]},{"day":2,"wd":"Tuesday","codes":["NBR"]},{"day":3,"wd":"Wednesday","codes":["NBR"]},{"day":4,"wd":"Thursday","codes":[]},{"day":5,"wd":"Friday","codes":["NV"]},{"day":6,"wd":"Saturday","codes":["ELEC"]},{"day":7,"wd":"Sunday","codes":["TS"]},{"day":8,"wd":"Monday","codes":[]},{"day":9,"wd":"Tuesday","codes":["MH"]},{"day":10,"wd":"Wednesday","codes":["BS"]},{"day":11,"wd":"Thursday","codes":[]},{"day":12,"wd":"Friday","codes":[]},{"day":13,"wd":"Saturday","codes":[]},{"day":14,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":15,"wd":"Monday","codes":[]},{"day":16,"wd":"Tuesday","codes":["MH"]},{"day":17,"wd":"Wednesday","codes":["BS"]},{"day":18,"wd":"Thursday","codes":[]},{"day":19,"wd":"Friday","codes":[]},{"day":20,"wd":"Saturday","codes":["LDA","HOV"]},{"day":21,"wd":"Sunday","codes":["MP"]},{"day":22,"wd":"Monday","codes":[]},{"day":23,"wd":"Tuesday","codes":["MH"]},{"day":24,"wd":"Wednesday","codes":["BS"]},{"day":25,"wd":"Thursday","codes":[]},{"day":26,"wd":"Friday","codes":[]},{"day":27,"wd":"Saturday","codes":["LDA"]},{"day":28,"wd":"Sunday","codes":["CS","EVG"]}],"MARCH":[{"day":1,"wd":"Monday","codes":[]},{"day":2,"wd":"Tuesday","codes":["MH"]},{"day":3,"wd":"Wednesday","codes":["BS"]},{"day":4,"wd":"Thursday","codes":[]},{"day":5,"wd":"Friday","codes":["NV"]},{"day":6,"wd":"Saturday","codes":[]},{"day":7,"wd":"Sunday","codes":["TS"]},{"day":8,"wd":"Monday","codes":[]},{"day":9,"wd":"Tuesday","codes":["MH"]},{"day":10,"wd":"Wednesday","codes":["BS"]},{"day":11,"wd":"Thursday","codes":[]},{"day":12,"wd":"Friday","codes":[]},{"day":13,"wd":"Saturday","codes":[]},{"day":14,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":15,"wd":"Monday","codes":[]},{"day":16,"wd":"Tuesday","codes":["MH"]},{"day":17,"wd":"Wednesday","codes":["BS"]},{"day":18,"wd":"Thursday","codes":[]},{"day":19,"wd":"Friday","codes":[]},{"day":20,"wd":"Saturday","codes":["HOV"]},{"day":21,"wd":"Sunday","codes":["MP","PS"]},{"day":22,"wd":"Monday","codes":[]},{"day":23,"wd":"Tuesday","codes":["MH"]},{"day":24,"wd":"Wednesday","codes":["BS"]},{"day":25,"wd":"Thursday","codes":[]},{"day":26,"wd":"Friday","codes":["GFS"]},{"day":27,"wd":"Saturday","codes":[]},{"day":28,"wd":"Sunday","codes":["ESS","EVG"]},{"day":29,"wd":"Monday","codes":["EMS"]},{"day":30,"wd":"Tuesday","codes":["MH"]},{"day":31,"wd":"Wednesday","codes":["BS"]}],"APRIL":[{"day":1,"wd":"Thursday","codes":[]},{"day":2,"wd":"Friday","codes":["NV"]},{"day":3,"wd":"Saturday","codes":[]},{"day":4,"wd":"Sunday","codes":["TS"]},{"day":5,"wd":"Monday","codes":["F&P"]},{"day":6,"wd":"Tuesday","codes":["F&P"]},{"day":7,"wd":"Wednesday","codes":["F&P"]},{"day":8,"wd":"Thursday","codes":["F&P"]},{"day":9,"wd":"Friday","codes":["F&P"]},{"day":10,"wd":"Saturday","codes":[]},{"day":11,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":12,"wd":"Monday","codes":[]},{"day":13,"wd":"Tuesday","codes":["MH"]},{"day":14,"wd":"Wednesday","codes":["BS"]},{"day":15,"wd":"Thursday","codes":[]},{"day":16,"wd":"Friday","codes":[]},{"day":17,"wd":"Saturday","codes":["HOV"]},{"day":18,"wd":"Sunday","codes":["MP"]},{"day":19,"wd":"Monday","codes":[]},{"day":20,"wd":"Tuesday","codes":["MH"]},{"day":21,"wd":"Wednesday","codes":["BS"]},{"day":22,"wd":"Thursday","codes":[]},{"day":23,"wd":"Friday","codes":[]},{"day":24,"wd":"Saturday","codes":[]},{"day":25,"wd":"Sunday","codes":["CS","EVG"]},{"day":26,"wd":"Monday","codes":[]},{"day":27,"wd":"Tuesday","codes":["MH"]},{"day":28,"wd":"Wednesday","codes":["BS"]},{"day":29,"wd":"Thursday","codes":[]},{"day":30,"wd":"Friday","codes":[]}],"MAY":[{"day":1,"wd":"Saturday","codes":["WD"]},{"day":2,"wd":"Sunday","codes":["TS"]},{"day":3,"wd":"Monday","codes":["NBR"]},{"day":4,"wd":"Tuesday","codes":["NBR"]},{"day":5,"wd":"Wednesday","codes":["NBR"]},{"day":6,"wd":"Thursday","codes":[]},{"day":7,"wd":"Friday","codes":["NV"]},{"day":8,"wd":"Saturday","codes":[]},{"day":9,"wd":"Sunday","codes":["MD","MOV","DOZ"]},{"day":10,"wd":"Monday","codes":[]},{"day":11,"wd":"Tuesday","codes":["MH"]},{"day":12,"wd":"Wednesday","codes":["BS"]},{"day":13,"wd":"Thursday","codes":[]},{"day":14,"wd":"Friday","codes":[]},{"day":15,"wd":"Saturday","codes":["HOV"]},{"day":16,"wd":"Sunday","codes":["MP"]},{"day":17,"wd":"Monday","codes":[]},{"day":18,"wd":"Tuesday","codes":["MH"]},{"day":19,"wd":"Wednesday","codes":["BS"]},{"day":20,"wd":"Thursday","codes":[]},{"day":21,"wd":"Friday","codes":[]},{"day":22,"wd":"Saturday","codes":[]},{"day":23,"wd":"Sunday","codes":["CS"]},{"day":24,"wd":"Monday","codes":[]},{"day":25,"wd":"Tuesday","codes":["MH"]},{"day":26,"wd":"Wednesday","codes":["BS"]},{"day":27,"wd":"Thursday","codes":["CD"]},{"day":28,"wd":"Friday","codes":[]},{"day":29,"wd":"Saturday","codes":[]},{"day":30,"wd":"Sunday","codes":["CS","EVG"]},{"day":31,"wd":"Monday","codes":[]}],"JUNE":[{"day":1,"wd":"Tuesday","codes":["MH"]},{"day":2,"wd":"Wednesday","codes":["BS"]},{"day":3,"wd":"Thursday","codes":[]},{"day":4,"wd":"Friday","codes":["NV"]},{"day":5,"wd":"Saturday","codes":[]},{"day":6,"wd":"Sunday","codes":["TS"]},{"day":7,"wd":"Monday","codes":[]},{"day":8,"wd":"Tuesday","codes":["MH"]},{"day":9,"wd":"Wednesday","codes":["BS"]},{"day":10,"wd":"Thursday","codes":[]},{"day":11,"wd":"Friday","codes":[]},{"day":12,"wd":"Saturday","codes":["DD","LDA"]},{"day":13,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":14,"wd":"Monday","codes":[]},{"day":15,"wd":"Tuesday","codes":["MH"]},{"day":16,"wd":"Wednesday","codes":["BS"]},{"day":17,"wd":"Thursday","codes":[]},{"day":18,"wd":"Friday","codes":[]},{"day":19,"wd":"Saturday","codes":["HOV"]},{"day":20,"wd":"Sunday","codes":["FD","MP"]},{"day":21,"wd":"Monday","codes":[]},{"day":22,"wd":"Tuesday","codes":["MH"]},{"day":23,"wd":"Wednesday","codes":["BS"]},{"day":24,"wd":"Thursday","codes":[]},{"day":25,"wd":"Friday","codes":[]},{"day":26,"wd":"Saturday","codes":[]},{"day":27,"wd":"Sunday","codes":["CS","EVG"]},{"day":28,"wd":"Monday","codes":[]},{"day":29,"wd":"Tuesday","codes":["MH"]},{"day":30,"wd":"Wednesday","codes":["BS"]}],"JULY":[{"day":1,"wd":"Thursday","codes":[]},{"day":2,"wd":"Friday","codes":["NV"]},{"day":3,"wd":"Saturday","codes":[]},{"day":4,"wd":"Sunday","codes":["PD"]},{"day":5,"wd":"Monday","codes":["F&P"]},{"day":6,"wd":"Tuesday","codes":["F&P"]},{"day":7,"wd":"Wednesday","codes":["F&P"]},{"day":8,"wd":"Thursday","codes":["F&P"]},{"day":9,"wd":"Friday","codes":["F&P"]},{"day":10,"wd":"Saturday","codes":[]},{"day":11,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":12,"wd":"Monday","codes":[]},{"day":13,"wd":"Tuesday","codes":["MH"]},{"day":14,"wd":"Wednesday","codes":["BS"]},{"day":15,"wd":"Thursday","codes":[]},{"day":16,"wd":"Friday","codes":[]},{"day":17,"wd":"Saturday","codes":["HOV"]},{"day":18,"wd":"Sunday","codes":["MP"]},{"day":19,"wd":"Monday","codes":[]},{"day":20,"wd":"Tuesday","codes":["MH"]},{"day":21,"wd":"Wednesday","codes":["BS"]},{"day":22,"wd":"Thursday","codes":[]},{"day":23,"wd":"Friday","codes":[]},{"day":24,"wd":"Saturday","codes":[]},{"day":25,"wd":"Sunday","codes":["CS","EVG"]},{"day":26,"wd":"Monday","codes":[]},{"day":27,"wd":"Tuesday","codes":["MH"]},{"day":28,"wd":"Wednesday","codes":["BS"]},{"day":29,"wd":"Thursday","codes":[]},{"day":30,"wd":"Friday","codes":[]},{"day":31,"wd":"Saturday","codes":[]}],"AUGUST":[{"day":1,"wd":"Sunday","codes":["TS"]},{"day":2,"wd":"Monday","codes":["NBR"]},{"day":3,"wd":"Tuesday","codes":["NBR"]},{"day":4,"wd":"Wednesday","codes":["NBR"]},{"day":5,"wd":"Thursday","codes":[]},{"day":6,"wd":"Friday","codes":["NV"]},{"day":7,"wd":"Saturday","codes":[]},{"day":8,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":9,"wd":"Monday","codes":[]},{"day":10,"wd":"Tuesday","codes":["MH"]},{"day":11,"wd":"Wednesday","codes":["BS"]},{"day":12,"wd":"Thursday","codes":[]},{"day":13,"wd":"Friday","codes":[]},{"day":14,"wd":"Saturday","codes":["LDA"]},{"day":15,"wd":"Sunday","codes":["MP"]},{"day":16,"wd":"Monday","codes":[]},{"day":17,"wd":"Tuesday","codes":["MH"]},{"day":18,"wd":"Wednesday","codes":["BS"]},{"day":19,"wd":"Thursday","codes":[]},{"day":20,"wd":"Friday","codes":[]},{"day":21,"wd":"Saturday","codes":["LDA","HOV"]},{"day":22,"wd":"Sunday","codes":["CS"]},{"day":23,"wd":"Monday","codes":[]},{"day":24,"wd":"Tuesday","codes":["FAD"]},{"day":25,"wd":"Wednesday","codes":["BS"]},{"day":26,"wd":"Thursday","codes":[]},{"day":27,"wd":"Friday","codes":[]},{"day":28,"wd":"Saturday","codes":[]},{"day":29,"wd":"Sunday","codes":["CS","EVG","NC"]},{"day":30,"wd":"Monday","codes":[]},{"day":31,"wd":"Tuesday","codes":["MH"]}],"SEPTEMBER":[{"day":1,"wd":"Wednesday","codes":["BS"]},{"day":2,"wd":"Thursday","codes":[]},{"day":3,"wd":"Friday","codes":["NV"]},{"day":4,"wd":"Saturday","codes":[]},{"day":5,"wd":"Sunday","codes":["TS"]},{"day":6,"wd":"Monday","codes":[]},{"day":7,"wd":"Tuesday","codes":["MH"]},{"day":8,"wd":"Wednesday","codes":["BS"]},{"day":9,"wd":"Thursday","codes":[]},{"day":10,"wd":"Friday","codes":[]},{"day":11,"wd":"Saturday","codes":[]},{"day":12,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":13,"wd":"Monday","codes":[]},{"day":14,"wd":"Tuesday","codes":["MH"]},{"day":15,"wd":"Wednesday","codes":["BS"]},{"day":16,"wd":"Thursday","codes":[]},{"day":17,"wd":"Friday","codes":[]},{"day":18,"wd":"Saturday","codes":["HOV"]},{"day":19,"wd":"Sunday","codes":["MP"]},{"day":20,"wd":"Monday","codes":[]},{"day":21,"wd":"Tuesday","codes":["MH"]},{"day":22,"wd":"Wednesday","codes":["BS"]},{"day":23,"wd":"Thursday","codes":[]},{"day":24,"wd":"Friday","codes":[]},{"day":25,"wd":"Saturday","codes":[]},{"day":26,"wd":"Sunday","codes":["CS","EVG"]},{"day":27,"wd":"Monday","codes":[]},{"day":28,"wd":"Tuesday","codes":["MH"]},{"day":29,"wd":"Wednesday","codes":["BS"]},{"day":30,"wd":"Thursday","codes":[]}],"OCTOBER":[{"day":1,"wd":"Friday","codes":["NV","IND"]},{"day":2,"wd":"Saturday","codes":[]},{"day":3,"wd":"Sunday","codes":["TS"]},{"day":4,"wd":"Monday","codes":["F&P"]},{"day":5,"wd":"Tuesday","codes":["F&P"]},{"day":6,"wd":"Wednesday","codes":["F&P"]},{"day":7,"wd":"Thursday","codes":["F&P"]},{"day":8,"wd":"Friday","codes":["F&P"]},{"day":9,"wd":"Saturday","codes":[]},{"day":10,"wd":"Sunday","codes":["ATS"]},{"day":11,"wd":"Monday","codes":[]},{"day":12,"wd":"Tuesday","codes":["MH"]},{"day":13,"wd":"Wednesday","codes":["BS"]},{"day":14,"wd":"Thursday","codes":[]},{"day":15,"wd":"Friday","codes":[]},{"day":16,"wd":"Saturday","codes":["HOV"]},{"day":17,"wd":"Sunday","codes":["MP"]},{"day":18,"wd":"Monday","codes":[]},{"day":19,"wd":"Tuesday","codes":["MH"]},{"day":20,"wd":"Wednesday","codes":["BS"]},{"day":21,"wd":"Thursday","codes":[]},{"day":22,"wd":"Friday","codes":[]},{"day":23,"wd":"Saturday","codes":[]},{"day":24,"wd":"Sunday","codes":["CS"]},{"day":25,"wd":"Monday","codes":[]},{"day":26,"wd":"Tuesday","codes":["MH"]},{"day":27,"wd":"Wednesday","codes":["BS"]},{"day":28,"wd":"Thursday","codes":[]},{"day":29,"wd":"Friday","codes":[]},{"day":30,"wd":"Saturday","codes":[]},{"day":31,"wd":"Sunday","codes":["CS","EVG"]}],"NOVEMBER":[{"day":1,"wd":"Monday","codes":["NBR"]},{"day":2,"wd":"Tuesday","codes":["NBR"]},{"day":3,"wd":"Wednesday","codes":["NBR"]},{"day":4,"wd":"Thursday","codes":[]},{"day":5,"wd":"Friday","codes":["NV"]},{"day":6,"wd":"Saturday","codes":["BCG"]},{"day":7,"wd":"Sunday","codes":["TS"]},{"day":8,"wd":"Monday","codes":[]},{"day":9,"wd":"Tuesday","codes":["MH"]},{"day":10,"wd":"Wednesday","codes":["BS"]},{"day":11,"wd":"Thursday","codes":[]},{"day":12,"wd":"Friday","codes":[]},{"day":13,"wd":"Saturday","codes":[]},{"day":14,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":15,"wd":"Monday","codes":[]},{"day":16,"wd":"Tuesday","codes":["MH"]},{"day":17,"wd":"Wednesday","codes":["BS"]},{"day":18,"wd":"Thursday","codes":[]},{"day":19,"wd":"Friday","codes":[]},{"day":20,"wd":"Saturday","codes":["LDA","HOV"]},{"day":21,"wd":"Sunday","codes":["MP"]},{"day":22,"wd":"Monday","codes":[]},{"day":23,"wd":"Tuesday","codes":["MH"]},{"day":24,"wd":"Wednesday","codes":["BS"]},{"day":25,"wd":"Thursday","codes":[]},{"day":26,"wd":"Friday","codes":[]},{"day":27,"wd":"Saturday","codes":[]},{"day":28,"wd":"Sunday","codes":["CS","EVG"]},{"day":29,"wd":"Monday","codes":[]},{"day":30,"wd":"Tuesday","codes":["MH"]}],"DECEMBER":[{"day":1,"wd":"Wednesday","codes":["BS"]},{"day":2,"wd":"Thursday","codes":[]},{"day":3,"wd":"Friday","codes":["NV"]},{"day":4,"wd":"Saturday","codes":[]},{"day":5,"wd":"Sunday","codes":["TS"]},{"day":6,"wd":"Monday","codes":[]},{"day":7,"wd":"Tuesday","codes":["MH"]},{"day":8,"wd":"Wednesday","codes":["BS"]},{"day":9,"wd":"Thursday","codes":[]},{"day":10,"wd":"Friday","codes":[]},{"day":11,"wd":"Saturday","codes":["WR"]},{"day":12,"wd":"Sunday","codes":["CD"]},{"day":13,"wd":"Monday","codes":[]},{"day":14,"wd":"Tuesday","codes":["MH"]},{"day":15,"wd":"Wednesday","codes":["BS"]},{"day":16,"wd":"Thursday","codes":[]},{"day":17,"wd":"Friday","codes":[]},{"day":18,"wd":"Saturday","codes":["HOV"]},{"day":19,"wd":"Sunday","codes":["CC","MP"]},{"day":20,"wd":"Monday","codes":[]},{"day":21,"wd":"Tuesday","codes":["MH"]},{"day":22,"wd":"Wednesday","codes":["BS"]},{"day":23,"wd":"Thursday","codes":[]},{"day":24,"wd":"Friday","codes":["CES"]},{"day":25,"wd":"Saturday","codes":["CDS"]},{"day":26,"wd":"Sunday","codes":["CS","EVG"]},{"day":27,"wd":"Monday","codes":[]},{"day":28,"wd":"Tuesday","codes":["MH"]},{"day":29,"wd":"Wednesday","codes":["BS"]},{"day":30,"wd":"Thursday","codes":[]},{"day":31,"wd":"Friday","codes":["NYES"]}]}, LEG={"ANN":"GAC Ikeja Anniversary","ATG":"Annual Thanksgiving","BCG":"Bible College Graduation","BCS":"Baptismal Class","BS":"Bible Study","CC":"Christmas Carol","CD":"Children's Day","CDS":"Christmas Day Service","CES":"Christmas Eve Service","CH":"Couples Hangout","CS":"Celebration Service","DOZ":"Daughters of Zion","EFS":"Easter Friday Service","EMS":"Easter Monday Service","ESS":"Easter Sunday Service","EVG":"Evangelism","F&P":"Fasting & Prayer","FAD":"Founder Appreciation Day","FD":"Fathers' Day","GFS":"Good Friday Service","HCS":"Holy Communion Service","ELEC":"Nigerian Elections","LDA":"Leadership Dev. Academy","MD":"Mothers' Day","MH":"Miracle Hour","MOV":"Men of Valour","MP":"Monthly Prayer","NBR":"New Birth Revival","NV":"Night Vigil","NYES":"New Year Eve","PD":"Praise Day","PS":"Palm Sunday","SF":"Singles Forum","SP":"Special Programme","TS":"Thanksgiving Service","WR":"Workers Retreat","NC":"National Concert","NYD":"New Year's Day","WD":"Workers' Day","DD":"Democracy Day","SWD":"Soul Winners Day","ATS":"Annual Thanksgiving Service","HOV":"Hour of Victory","IND":"Independence Day"}, CAT={"TS":"thanks","ATS":"thanks","F&P":"fast","NBR":"revival","LDA":"lead","WR":"workers","NYD":"holiday","WD":"holiday","DD":"holiday","ELEC":"holiday","HOV":"victory","IND":"holiday"}, UNKNOWN=[];
+const DATA={"JANUARY":[{"day":1,"wd":"Friday","codes":["NYD"]},{"day":2,"wd":"Saturday","codes":[]},{"day":3,"wd":"Sunday","codes":["TS"]},{"day":4,"wd":"Monday","codes":["F&P"]},{"day":5,"wd":"Tuesday","codes":["F&P"]},{"day":6,"wd":"Wednesday","codes":["F&P"]},{"day":7,"wd":"Thursday","codes":["F&P"]},{"day":8,"wd":"Friday","codes":["F&P"]},{"day":9,"wd":"Saturday","codes":["SWD"]},{"day":10,"wd":"Sunday","codes":["ANN"]},{"day":11,"wd":"Monday","codes":[]},{"day":12,"wd":"Tuesday","codes":["MH"]},{"day":13,"wd":"Wednesday","codes":["BS"]},{"day":14,"wd":"Thursday","codes":[]},{"day":15,"wd":"Friday","codes":[]},{"day":16,"wd":"Saturday","codes":["ELEC"]},{"day":17,"wd":"Sunday","codes":["MP"]},{"day":18,"wd":"Monday","codes":[]},{"day":19,"wd":"Tuesday","codes":["MH"]},{"day":20,"wd":"Wednesday","codes":["BS"]},{"day":21,"wd":"Thursday","codes":[]},{"day":22,"wd":"Friday","codes":[]},{"day":23,"wd":"Saturday","codes":[]},{"day":24,"wd":"Sunday","codes":["CS"]},{"day":25,"wd":"Monday","codes":[]},{"day":26,"wd":"Tuesday","codes":["MH"]},{"day":27,"wd":"Wednesday","codes":["BS"]},{"day":28,"wd":"Thursday","codes":[]},{"day":29,"wd":"Friday","codes":[]},{"day":30,"wd":"Saturday","codes":[]},{"day":31,"wd":"Sunday","codes":["CS","EVG"]}],"FEBRUARY":[{"day":1,"wd":"Monday","codes":["NBR"]},{"day":2,"wd":"Tuesday","codes":["NBR"]},{"day":3,"wd":"Wednesday","codes":["NBR"]},{"day":4,"wd":"Thursday","codes":[]},{"day":5,"wd":"Friday","codes":["NV"]},{"day":6,"wd":"Saturday","codes":["ELEC"]},{"day":7,"wd":"Sunday","codes":["TS"]},{"day":8,"wd":"Monday","codes":[]},{"day":9,"wd":"Tuesday","codes":["MH"]},{"day":10,"wd":"Wednesday","codes":["BS"]},{"day":11,"wd":"Thursday","codes":[]},{"day":12,"wd":"Friday","codes":[]},{"day":13,"wd":"Saturday","codes":[]},{"day":14,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":15,"wd":"Monday","codes":[]},{"day":16,"wd":"Tuesday","codes":["MH"]},{"day":17,"wd":"Wednesday","codes":["BS"]},{"day":18,"wd":"Thursday","codes":[]},{"day":19,"wd":"Friday","codes":[]},{"day":20,"wd":"Saturday","codes":["LDA","HOV"]},{"day":21,"wd":"Sunday","codes":["MP"]},{"day":22,"wd":"Monday","codes":[]},{"day":23,"wd":"Tuesday","codes":["MH"]},{"day":24,"wd":"Wednesday","codes":["BS"]},{"day":25,"wd":"Thursday","codes":[]},{"day":26,"wd":"Friday","codes":[]},{"day":27,"wd":"Saturday","codes":["LDA"]},{"day":28,"wd":"Sunday","codes":["CS","EVG"]}],"MARCH":[{"day":1,"wd":"Monday","codes":[]},{"day":2,"wd":"Tuesday","codes":["MH"]},{"day":3,"wd":"Wednesday","codes":["BS"]},{"day":4,"wd":"Thursday","codes":[]},{"day":5,"wd":"Friday","codes":["NV"]},{"day":6,"wd":"Saturday","codes":[]},{"day":7,"wd":"Sunday","codes":["TS"]},{"day":8,"wd":"Monday","codes":[]},{"day":9,"wd":"Tuesday","codes":["MH"]},{"day":10,"wd":"Wednesday","codes":["BS"]},{"day":11,"wd":"Thursday","codes":[]},{"day":12,"wd":"Friday","codes":[]},{"day":13,"wd":"Saturday","codes":[]},{"day":14,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":15,"wd":"Monday","codes":[]},{"day":16,"wd":"Tuesday","codes":["MH"]},{"day":17,"wd":"Wednesday","codes":["BS"]},{"day":18,"wd":"Thursday","codes":[]},{"day":19,"wd":"Friday","codes":[]},{"day":20,"wd":"Saturday","codes":["HOV"]},{"day":21,"wd":"Sunday","codes":["MP","PS"]},{"day":22,"wd":"Monday","codes":[]},{"day":23,"wd":"Tuesday","codes":["MH"]},{"day":24,"wd":"Wednesday","codes":["BS"]},{"day":25,"wd":"Thursday","codes":[]},{"day":26,"wd":"Friday","codes":["GFS"]},{"day":27,"wd":"Saturday","codes":[]},{"day":28,"wd":"Sunday","codes":["ESS","EVG"]},{"day":29,"wd":"Monday","codes":["EMS"]},{"day":30,"wd":"Tuesday","codes":["MH"]},{"day":31,"wd":"Wednesday","codes":["BS"]}],"APRIL":[{"day":1,"wd":"Thursday","codes":[]},{"day":2,"wd":"Friday","codes":["NV"]},{"day":3,"wd":"Saturday","codes":[]},{"day":4,"wd":"Sunday","codes":["TS"]},{"day":5,"wd":"Monday","codes":["F&P"]},{"day":6,"wd":"Tuesday","codes":["F&P"]},{"day":7,"wd":"Wednesday","codes":["F&P"]},{"day":8,"wd":"Thursday","codes":["F&P"]},{"day":9,"wd":"Friday","codes":["F&P"]},{"day":10,"wd":"Saturday","codes":[]},{"day":11,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":12,"wd":"Monday","codes":[]},{"day":13,"wd":"Tuesday","codes":["MH"]},{"day":14,"wd":"Wednesday","codes":["BS"]},{"day":15,"wd":"Thursday","codes":[]},{"day":16,"wd":"Friday","codes":[]},{"day":17,"wd":"Saturday","codes":["HOV"]},{"day":18,"wd":"Sunday","codes":["MP"]},{"day":19,"wd":"Monday","codes":[]},{"day":20,"wd":"Tuesday","codes":["MH"]},{"day":21,"wd":"Wednesday","codes":["BS"]},{"day":22,"wd":"Thursday","codes":[]},{"day":23,"wd":"Friday","codes":[]},{"day":24,"wd":"Saturday","codes":[]},{"day":25,"wd":"Sunday","codes":["CS","EVG"]},{"day":26,"wd":"Monday","codes":[]},{"day":27,"wd":"Tuesday","codes":["MH"]},{"day":28,"wd":"Wednesday","codes":["BS"]},{"day":29,"wd":"Thursday","codes":[]},{"day":30,"wd":"Friday","codes":[]}],"MAY":[{"day":1,"wd":"Saturday","codes":["WD"]},{"day":2,"wd":"Sunday","codes":["TS"]},{"day":3,"wd":"Monday","codes":["NBR"]},{"day":4,"wd":"Tuesday","codes":["NBR"]},{"day":5,"wd":"Wednesday","codes":["NBR"]},{"day":6,"wd":"Thursday","codes":[]},{"day":7,"wd":"Friday","codes":["NV"]},{"day":8,"wd":"Saturday","codes":[]},{"day":9,"wd":"Sunday","codes":["MD","MOV","DOZ"]},{"day":10,"wd":"Monday","codes":[]},{"day":11,"wd":"Tuesday","codes":["MH"]},{"day":12,"wd":"Wednesday","codes":["BS"]},{"day":13,"wd":"Thursday","codes":[]},{"day":14,"wd":"Friday","codes":[]},{"day":15,"wd":"Saturday","codes":["HOV"]},{"day":16,"wd":"Sunday","codes":["MP"]},{"day":17,"wd":"Monday","codes":[]},{"day":18,"wd":"Tuesday","codes":["MH"]},{"day":19,"wd":"Wednesday","codes":["BS"]},{"day":20,"wd":"Thursday","codes":[]},{"day":21,"wd":"Friday","codes":[]},{"day":22,"wd":"Saturday","codes":[]},{"day":23,"wd":"Sunday","codes":["CS"]},{"day":24,"wd":"Monday","codes":[]},{"day":25,"wd":"Tuesday","codes":["MH"]},{"day":26,"wd":"Wednesday","codes":["BS"]},{"day":27,"wd":"Thursday","codes":["CD"]},{"day":28,"wd":"Friday","codes":[]},{"day":29,"wd":"Saturday","codes":[]},{"day":30,"wd":"Sunday","codes":["CS","EVG"]},{"day":31,"wd":"Monday","codes":[]}],"JUNE":[{"day":1,"wd":"Tuesday","codes":["MH"]},{"day":2,"wd":"Wednesday","codes":["BS"]},{"day":3,"wd":"Thursday","codes":[]},{"day":4,"wd":"Friday","codes":["NV"]},{"day":5,"wd":"Saturday","codes":[]},{"day":6,"wd":"Sunday","codes":["TS"]},{"day":7,"wd":"Monday","codes":[]},{"day":8,"wd":"Tuesday","codes":["MH"]},{"day":9,"wd":"Wednesday","codes":["BS"]},{"day":10,"wd":"Thursday","codes":[]},{"day":11,"wd":"Friday","codes":[]},{"day":12,"wd":"Saturday","codes":["DD","LDA"]},{"day":13,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":14,"wd":"Monday","codes":[]},{"day":15,"wd":"Tuesday","codes":["MH"]},{"day":16,"wd":"Wednesday","codes":["BS"]},{"day":17,"wd":"Thursday","codes":[]},{"day":18,"wd":"Friday","codes":[]},{"day":19,"wd":"Saturday","codes":["HOV"]},{"day":20,"wd":"Sunday","codes":["FD","MP"]},{"day":21,"wd":"Monday","codes":[]},{"day":22,"wd":"Tuesday","codes":["MH"]},{"day":23,"wd":"Wednesday","codes":["BS"]},{"day":24,"wd":"Thursday","codes":[]},{"day":25,"wd":"Friday","codes":[]},{"day":26,"wd":"Saturday","codes":[]},{"day":27,"wd":"Sunday","codes":["CS","EVG"]},{"day":28,"wd":"Monday","codes":[]},{"day":29,"wd":"Tuesday","codes":["MH"]},{"day":30,"wd":"Wednesday","codes":["BS"]}],"JULY":[{"day":1,"wd":"Thursday","codes":[]},{"day":2,"wd":"Friday","codes":["NV"]},{"day":3,"wd":"Saturday","codes":[]},{"day":4,"wd":"Sunday","codes":["PD"]},{"day":5,"wd":"Monday","codes":["F&P"]},{"day":6,"wd":"Tuesday","codes":["F&P"]},{"day":7,"wd":"Wednesday","codes":["F&P"]},{"day":8,"wd":"Thursday","codes":["F&P"]},{"day":9,"wd":"Friday","codes":["F&P"]},{"day":10,"wd":"Saturday","codes":[]},{"day":11,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":12,"wd":"Monday","codes":[]},{"day":13,"wd":"Tuesday","codes":["MH"]},{"day":14,"wd":"Wednesday","codes":["BS"]},{"day":15,"wd":"Thursday","codes":[]},{"day":16,"wd":"Friday","codes":[]},{"day":17,"wd":"Saturday","codes":["HOV"]},{"day":18,"wd":"Sunday","codes":["MP"]},{"day":19,"wd":"Monday","codes":[]},{"day":20,"wd":"Tuesday","codes":["MH"]},{"day":21,"wd":"Wednesday","codes":["BS"]},{"day":22,"wd":"Thursday","codes":[]},{"day":23,"wd":"Friday","codes":[]},{"day":24,"wd":"Saturday","codes":[]},{"day":25,"wd":"Sunday","codes":["CS","EVG"]},{"day":26,"wd":"Monday","codes":[]},{"day":27,"wd":"Tuesday","codes":["MH"]},{"day":28,"wd":"Wednesday","codes":["BS"]},{"day":29,"wd":"Thursday","codes":[]},{"day":30,"wd":"Friday","codes":[]},{"day":31,"wd":"Saturday","codes":[]}],"AUGUST":[{"day":1,"wd":"Sunday","codes":["TS"]},{"day":2,"wd":"Monday","codes":["NBR"]},{"day":3,"wd":"Tuesday","codes":["NBR"]},{"day":4,"wd":"Wednesday","codes":["NBR"]},{"day":5,"wd":"Thursday","codes":[]},{"day":6,"wd":"Friday","codes":["NV"]},{"day":7,"wd":"Saturday","codes":[]},{"day":8,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":9,"wd":"Monday","codes":[]},{"day":10,"wd":"Tuesday","codes":["MH"]},{"day":11,"wd":"Wednesday","codes":["BS"]},{"day":12,"wd":"Thursday","codes":[]},{"day":13,"wd":"Friday","codes":[]},{"day":14,"wd":"Saturday","codes":["LDA"]},{"day":15,"wd":"Sunday","codes":["MP"]},{"day":16,"wd":"Monday","codes":[]},{"day":17,"wd":"Tuesday","codes":["MH"]},{"day":18,"wd":"Wednesday","codes":["BS"]},{"day":19,"wd":"Thursday","codes":[]},{"day":20,"wd":"Friday","codes":[]},{"day":21,"wd":"Saturday","codes":["LDA","HOV"]},{"day":22,"wd":"Sunday","codes":["CS"]},{"day":23,"wd":"Monday","codes":[]},{"day":24,"wd":"Tuesday","codes":["FAD"]},{"day":25,"wd":"Wednesday","codes":["BS"]},{"day":26,"wd":"Thursday","codes":[]},{"day":27,"wd":"Friday","codes":[]},{"day":28,"wd":"Saturday","codes":[]},{"day":29,"wd":"Sunday","codes":["CS","EVG","NC"]},{"day":30,"wd":"Monday","codes":[]},{"day":31,"wd":"Tuesday","codes":["MH"]}],"SEPTEMBER":[{"day":1,"wd":"Wednesday","codes":["BS"]},{"day":2,"wd":"Thursday","codes":[]},{"day":3,"wd":"Friday","codes":["NV"]},{"day":4,"wd":"Saturday","codes":[]},{"day":5,"wd":"Sunday","codes":["TS"]},{"day":6,"wd":"Monday","codes":[]},{"day":7,"wd":"Tuesday","codes":["MH"]},{"day":8,"wd":"Wednesday","codes":["BS"]},{"day":9,"wd":"Thursday","codes":[]},{"day":10,"wd":"Friday","codes":[]},{"day":11,"wd":"Saturday","codes":[]},{"day":12,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":13,"wd":"Monday","codes":[]},{"day":14,"wd":"Tuesday","codes":["MH"]},{"day":15,"wd":"Wednesday","codes":["BS"]},{"day":16,"wd":"Thursday","codes":[]},{"day":17,"wd":"Friday","codes":[]},{"day":18,"wd":"Saturday","codes":["HOV"]},{"day":19,"wd":"Sunday","codes":["MP"]},{"day":20,"wd":"Monday","codes":[]},{"day":21,"wd":"Tuesday","codes":["MH"]},{"day":22,"wd":"Wednesday","codes":["BS"]},{"day":23,"wd":"Thursday","codes":[]},{"day":24,"wd":"Friday","codes":[]},{"day":25,"wd":"Saturday","codes":[]},{"day":26,"wd":"Sunday","codes":["CS","EVG"]},{"day":27,"wd":"Monday","codes":[]},{"day":28,"wd":"Tuesday","codes":["MH"]},{"day":29,"wd":"Wednesday","codes":["BS"]},{"day":30,"wd":"Thursday","codes":[]}],"OCTOBER":[{"day":1,"wd":"Friday","codes":["NV","IND"]},{"day":2,"wd":"Saturday","codes":[]},{"day":3,"wd":"Sunday","codes":["TS"]},{"day":4,"wd":"Monday","codes":["F&P"]},{"day":5,"wd":"Tuesday","codes":["F&P"]},{"day":6,"wd":"Wednesday","codes":["F&P"]},{"day":7,"wd":"Thursday","codes":["F&P"]},{"day":8,"wd":"Friday","codes":["F&P"]},{"day":9,"wd":"Saturday","codes":[]},{"day":10,"wd":"Sunday","codes":["ATS"]},{"day":11,"wd":"Monday","codes":[]},{"day":12,"wd":"Tuesday","codes":["MH"]},{"day":13,"wd":"Wednesday","codes":["BS"]},{"day":14,"wd":"Thursday","codes":[]},{"day":15,"wd":"Friday","codes":[]},{"day":16,"wd":"Saturday","codes":["HOV"]},{"day":17,"wd":"Sunday","codes":["MP"]},{"day":18,"wd":"Monday","codes":[]},{"day":19,"wd":"Tuesday","codes":["MH"]},{"day":20,"wd":"Wednesday","codes":["BS"]},{"day":21,"wd":"Thursday","codes":[]},{"day":22,"wd":"Friday","codes":[]},{"day":23,"wd":"Saturday","codes":[]},{"day":24,"wd":"Sunday","codes":["CS"]},{"day":25,"wd":"Monday","codes":[]},{"day":26,"wd":"Tuesday","codes":["MH"]},{"day":27,"wd":"Wednesday","codes":["BS"]},{"day":28,"wd":"Thursday","codes":[]},{"day":29,"wd":"Friday","codes":[]},{"day":30,"wd":"Saturday","codes":[]},{"day":31,"wd":"Sunday","codes":["CS","EVG"]}],"NOVEMBER":[{"day":1,"wd":"Monday","codes":["NBR"]},{"day":2,"wd":"Tuesday","codes":["NBR"]},{"day":3,"wd":"Wednesday","codes":["NBR"]},{"day":4,"wd":"Thursday","codes":[]},{"day":5,"wd":"Friday","codes":["NV"]},{"day":6,"wd":"Saturday","codes":["BCG"]},{"day":7,"wd":"Sunday","codes":["TS"]},{"day":8,"wd":"Monday","codes":[]},{"day":9,"wd":"Tuesday","codes":["MH"]},{"day":10,"wd":"Wednesday","codes":["BS"]},{"day":11,"wd":"Thursday","codes":[]},{"day":12,"wd":"Friday","codes":[]},{"day":13,"wd":"Saturday","codes":[]},{"day":14,"wd":"Sunday","codes":["MOV","DOZ"]},{"day":15,"wd":"Monday","codes":[]},{"day":16,"wd":"Tuesday","codes":["MH"]},{"day":17,"wd":"Wednesday","codes":["BS"]},{"day":18,"wd":"Thursday","codes":[]},{"day":19,"wd":"Friday","codes":[]},{"day":20,"wd":"Saturday","codes":["LDA","HOV"]},{"day":21,"wd":"Sunday","codes":["MP"]},{"day":22,"wd":"Monday","codes":[]},{"day":23,"wd":"Tuesday","codes":["MH"]},{"day":24,"wd":"Wednesday","codes":["BS"]},{"day":25,"wd":"Thursday","codes":[]},{"day":26,"wd":"Friday","codes":[]},{"day":27,"wd":"Saturday","codes":[]},{"day":28,"wd":"Sunday","codes":["CS","EVG"]},{"day":29,"wd":"Monday","codes":[]},{"day":30,"wd":"Tuesday","codes":["MH"]}],"DECEMBER":[{"day":1,"wd":"Wednesday","codes":["BS"]},{"day":2,"wd":"Thursday","codes":[]},{"day":3,"wd":"Friday","codes":["NV"]},{"day":4,"wd":"Saturday","codes":[]},{"day":5,"wd":"Sunday","codes":["TS"]},{"day":6,"wd":"Monday","codes":[]},{"day":7,"wd":"Tuesday","codes":["MH"]},{"day":8,"wd":"Wednesday","codes":["BS"]},{"day":9,"wd":"Thursday","codes":[]},{"day":10,"wd":"Friday","codes":[]},{"day":11,"wd":"Saturday","codes":["WR"]},{"day":12,"wd":"Sunday","codes":["CD"]},{"day":13,"wd":"Monday","codes":[]},{"day":14,"wd":"Tuesday","codes":["MH"]},{"day":15,"wd":"Wednesday","codes":["BS"]},{"day":16,"wd":"Thursday","codes":[]},{"day":17,"wd":"Friday","codes":[]},{"day":18,"wd":"Saturday","codes":["HOV"]},{"day":19,"wd":"Sunday","codes":["CC","MP"]},{"day":20,"wd":"Monday","codes":[]},{"day":21,"wd":"Tuesday","codes":["MH"]},{"day":22,"wd":"Wednesday","codes":["BS"]},{"day":23,"wd":"Thursday","codes":[]},{"day":24,"wd":"Friday","codes":["CES"]},{"day":25,"wd":"Saturday","codes":["CDS"]},{"day":26,"wd":"Sunday","codes":["CS","EVG"]},{"day":27,"wd":"Monday","codes":[]},{"day":28,"wd":"Tuesday","codes":["MH"]},{"day":29,"wd":"Wednesday","codes":["BS"]},{"day":30,"wd":"Thursday","codes":[]},{"day":31,"wd":"Friday","codes":["NYES"]}]}, LEG={"ANN":"GAC Ikeja Anniversary","ATG":"Annual Thanksgiving","BCG":"Bible College Graduation","BCS":"Baptismal Class","BS":"Bible Study","CC":"Christmas Carol","CD":"Children's Day","CDS":"Christmas Day Service","CES":"Christmas Eve Service","CH":"Couples Hangout","CS":"Celebration Service","DOZ":"Daughters of Zion","EFS":"Easter Friday Service","EMS":"Easter Monday Service","ESS":"Easter Sunday Service","EVG":"Evangelism","F&P":"Fasting & Prayer","FAD":"Founder Appreciation Day","FD":"Fathers' Day","GFS":"Good Friday Service","HCS":"Holy Communion Service","ELEC":"Nigerian Elections","LDA":"Leadership Dev. Academy","MD":"Mothers' Day","MH":"Miracle Hour","MOV":"Men of Valour","MP":"Monthly Prayer","NBR":"New Birth Revival","NV":"Night Vigil","NYES":"New Year Eve","PD":"Praise Day","PS":"Palm Sunday","SF":"Singles Forum","SP":"Special Programme","TS":"Thanksgiving Service","WR":"Workers Retreat","NC":"National Concert","NYD":"New Year's Day","WD":"Workers' Day","DD":"Democracy Day","SWD":"Soul Winners Day","ATS":"Annual Thanksgiving Service","IND":"Independence Day","HOV":"Hour of Victory"}, CAT={"TS":"thanks","ATS":"thanks","F&P":"fast","NBR":"revival","LDA":"lead","WR":"workers","NYD":"holiday","WD":"holiday","DD":"holiday","ELEC":"holiday","IND":"holiday","HOV":"victory"};
 const MONTHS=["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST","SEPTEMBER","OCTOBER","NOVEMBER","DECEMBER"];
 const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
-const DOWFULL={Sunday:0,Monday:1,Tuesday:2,Wednesday:3,Thursday:4,Friday:5,Saturday:6};
+const DOWI={Sunday:0,Monday:1,Tuesday:2,Wednesday:3,Thursday:4,Friday:5,Saturday:6};
+const CATVAR={thanks:'--th',fast:'--fa',revival:'--re',lead:'--le',workers:'--wo',holiday:'--ho',victory:'--vi'};
 const TYPES=["Keep as scheduled","Reschedule / change date","Remove this","Add something here","Timing / clash concern","General comment"];
-const KEY="gacip2027_webreview_v1";
-let S={name:"",role:"",obs:[]}, curMonth=0, modalScope=null, editId=null, pickType="General comment";
+const KEY="gacip2027_review_v2";
+let S={name:"",role:"",obs:[]}, cur=0, view='list', scope=null, editId=null, ptype="General comment";
+
 function load(){try{const r=localStorage.getItem(KEY);if(r)S=JSON.parse(r);}catch(e){}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
-function esc(s){return(s||"").replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
-function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1900);}
+function esc(s){return(s==null?'':String(s)).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function cap(m){return m.charAt(0)+m.slice(1).toLowerCase();}
 function evName(c){return LEG[c]||c;}
+function catOf(codes){for(const c of codes){if(CAT[c])return CAT[c];}return 'pr';}
+function accColor(codes){const cat=catOf(codes);const v=CATVAR[cat];return v?`var(${v})`:'#8a93a6';}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(window._tt);window._tt=setTimeout(()=>t.classList.remove('show'),1900);}
+
 function startReview(){const n=document.getElementById('gName').value.trim();
  if(!n){document.getElementById('gName').focus();toast('Please enter your name');return;}
- S.name=n;S.role=document.getElementById('gRole').value.trim();save();
- document.getElementById('gate').classList.add('hide');document.getElementById('app').classList.remove('hide');
- renderShell();renderMonth(curMonth);renderObs();}
+ S.name=n;S.role=document.getElementById('gRole').value.trim();save();showApp();}
+function showApp(){document.getElementById('gate').classList.add('hide');document.getElementById('app').classList.remove('hide');
+ document.getElementById('actionbar').classList.remove('hide');
+ document.getElementById('who').textContent=S.name+(S.role?(' · '+S.role):'');
+ buildStrip();buildKey();renderMonth();updateCount();}
 function editIdentity(e){e.preventDefault();document.getElementById('gName').value=S.name;document.getElementById('gRole').value=S.role;
- document.getElementById('app').classList.add('hide');document.getElementById('gate').classList.remove('hide');window.scrollTo(0,0);}
-function renderShell(){document.getElementById('who').textContent=S.name+(S.role?(" ("+S.role+")"):"");
- const mt=document.getElementById('months');mt.innerHTML="";
- MONTHS.forEach((m,i)=>{const b=document.createElement('button');b.className='mtab'+(i===curMonth?' active':'');
-  b.textContent=m.charAt(0)+m.slice(1).toLowerCase();b.onclick=()=>{curMonth=i;renderShell();renderMonth(i);window.scrollTo({top:0,behavior:'smooth'});};mt.appendChild(b);});
- document.getElementById('dow').innerHTML=DOW.map(d=>`<div class="dow">${d}</div>`).join("");
- document.getElementById('legend').innerHTML=Object.keys(LEG).sort().map(k=>`<div><b>${k}</b> ${esc(LEG[k])}</div>`).join("");}
-function renderMonth(i){const m=MONTHS[i];document.getElementById('mTitle').textContent=m.charAt(0)+m.slice(1).toLowerCase();
- const days=DATA[m];const first=DOWFULL[days[0].wd];const cal=document.getElementById('cal');cal.innerHTML="";
+ document.getElementById('app').classList.add('hide');document.getElementById('actionbar').classList.add('hide');
+ document.getElementById('gate').classList.remove('hide');window.scrollTo({top:0,behavior:'smooth'});}
+
+function buildStrip(){const el=document.getElementById('mstrip');el.innerHTML='';
+ MONTHS.forEach((m,i)=>{const has=DATA[m].some(d=>d.codes.length);const b=document.createElement('button');
+  b.className='mpill'+(i===cur?' on':'')+(has?' has':'');b.textContent=cap(m).slice(0,3);
+  b.onclick=()=>{cur=i;renderMonth();};el.appendChild(b);});}
+function buildKey(){document.getElementById('keygrid').innerHTML=Object.keys(LEG).sort().map(k=>`<div><b>${k}</b> ${esc(LEG[k])}</div>`).join('');}
+function stepMonth(d){cur=(cur+d+12)%12;renderMonth();}
+function setView(v){view=v;document.getElementById('tList').classList.toggle('on',v==='list');document.getElementById('tGrid').classList.toggle('on',v==='grid');
+ document.getElementById('listView').classList.toggle('hide',v!=='list');document.getElementById('gridView').classList.toggle('hide',v!=='grid');renderMonth();}
+
+function renderMonth(){const m=MONTHS[cur];document.getElementById('mName').textContent=cap(m);
+ [...document.querySelectorAll('.mpill')].forEach((p,i)=>p.classList.toggle('on',i===cur));
+ const strip=document.getElementById('mstrip');const on=strip.querySelector('.mpill.on');if(on)on.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+ if(view==='grid')renderGrid(m);else renderList(m);}
+
+function renderGrid(m){const days=DATA[m];const first=DOWI[days[0].wd];
+ document.getElementById('dow').innerHTML=DOW.map(d=>`<div class="dow">${d}</div>`).join('');
+ const cal=document.getElementById('cal');cal.innerHTML='';
  for(let k=0;k<first;k++){const e=document.createElement('div');e.className='cell empty';cal.appendChild(e);}
- days.forEach(d=>{const c=document.createElement('div');const sun=d.wd==='Sunday';const hasEv=d.codes.length>0;
-  c.className='cell'+(hasEv?' ev':'')+(sun?' sun':'');
-  const done=S.obs.some(o=>o.month===i&&o.day===d.day);if(done)c.classList.add('done');
-  let tags="";d.codes.forEach(code=>{const cat=CAT[code]||'prog';tags+=`<span class="evt ${cat}" title="${esc(evName(code))}">${esc(code)}</span>`;});
-  c.innerHTML=`<span class="dn">${d.day}</span><div class="evtags">${tags}</div>`+(done?'<span class="has"></span>':'');
-  c.onclick=()=>openDate(i,d);cal.appendChild(c);});}
-function qtypesRender(sel){const q=document.getElementById('qtypes');q.innerHTML="";
- TYPES.forEach(t=>{const b=document.createElement('button');b.className='qb'+(t===sel?' on':'');b.textContent=t;b.onclick=()=>{pickType=t;qtypesRender(t);};q.appendChild(b);});}
-function openDate(i,d){editId=null;pickType=d.codes.length?"Timing / clash concern":"Add something here";
- const dn=d.day,mn=MONTHS[i].charAt(0)+MONTHS[i].slice(1).toLowerCase();
- const evs=d.codes.length?d.codes.map(c=>evName(c)).join(", "):"No programme scheduled";
- modalScope={type:'date',month:i,day:dn,label:`${dn} ${mn} (${d.wd}) — ${evs}`};
- document.getElementById('mdTitle').textContent='Observation on a date';
- document.getElementById('mdScope').innerHTML=`<b>${dn} ${mn}</b> · ${d.wd} · ${esc(evs)}`;
- document.getElementById('mdNote').value="";qtypesRender(pickType);showModal();}
-function openMonth(){editId=null;pickType="General comment";const mn=MONTHS[curMonth].charAt(0)+MONTHS[curMonth].slice(1).toLowerCase();
- modalScope={type:'month',month:curMonth,day:null,label:`${mn} (whole month)`};
- document.getElementById('mdTitle').textContent='Comment on the month';
- document.getElementById('mdScope').innerHTML=`<b>${mn}</b> — anything about this month overall`;
- document.getElementById('mdNote').value="";qtypesRender(pickType);showModal();}
-function openGeneral(){editId=null;pickType="General comment";
- modalScope={type:'general',month:null,day:null,label:'General — whole calendar'};
- document.getElementById('mdTitle').textContent='General comment';
- document.getElementById('mdScope').innerHTML=`About the <b>whole 2027 calendar</b> — structure, balance, missing programmes, etc.`;
- document.getElementById('mdNote').value="";qtypesRender(pickType);showModal();}
-function showModal(){document.getElementById('ovl').classList.remove('hide');}
-function closeModal(){document.getElementById('ovl').classList.add('hide');editId=null;}
-function saveObs(){const note=document.getElementById('mdNote').value.trim();
- if(!note){document.getElementById('mdNote').focus();toast('Please write your observation');return;}
- if(editId){const o=S.obs.find(x=>x.id===editId);if(o){o.type=pickType;o.note=note;}}
- else{S.obs.push({id:Date.now()+''+Math.floor(Math.random()*999),scope:modalScope.type,month:modalScope.month,day:modalScope.day,label:modalScope.label,type:pickType,note:note});}
- save();closeModal();renderObs();if(curMonth!=null)renderMonth(curMonth);updateCount();toast(editId?'Updated':'Observation added');}
-function editObs(id){const o=S.obs.find(x=>x.id===id);if(!o)return;editId=id;modalScope={type:o.scope,month:o.month,day:o.day,label:o.label};
- pickType=o.type;document.getElementById('mdTitle').textContent='Edit observation';
- document.getElementById('mdScope').innerHTML=esc(o.label);document.getElementById('mdNote').value=o.note;qtypesRender(o.type);showModal();}
-function delObs(id){S.obs=S.obs.filter(x=>x.id!==id);save();renderObs();if(curMonth!=null)renderMonth(curMonth);updateCount();}
-function renderObs(){updateCount();const el=document.getElementById('obsList');
- if(!S.obs.length){el.innerHTML='<div class="empty-note">No observations yet. Tap any date on the calendar, or use the buttons above, to add one.</div>';return;}
+ days.forEach(d=>{const c=document.createElement('div');const sun=d.wd==='Sunday';const ev=d.codes.length>0;
+  c.className='cell'+(sun?' sun':'');const done=S.obs.some(o=>o.month===cur&&o.day===d.day);if(done)c.classList.add('done');
+  let dots='';d.codes.forEach(code=>{const v=CATVAR[CAT[code]];dots+=`<i style="background:${v?`var(${v})`:'#c3cbda'}"></i>`;});
+  c.innerHTML=`<span class="d">${d.day}</span>`+(ev?`<div class="dots">${dots}</div>`:'')+(done?'<span class="dot"></span>':'');
+  c.onclick=()=>openDate(d);cal.appendChild(c);});}
+
+function renderList(m){const days=DATA[m].filter(d=>d.codes.length);const el=document.getElementById('evlist');
+ if(!days.length){el.innerHTML='<div class="emptyday">No programmes drafted this month. Use the button below to suggest one.</div>';return;}
+ el.innerHTML=days.map(d=>{const acc=accColor(d.codes);const done=S.obs.find(o=>o.month===cur&&o.day===d.day);
+  const names=d.codes.map(c=>evName(c)).join(' · ');
+  const tags=d.codes.map(c=>{const cat=CAT[c],v=CATVAR[cat];return v?`<span class="tag" style="background:var(${v})${cat==='lead'?';color:#201700':''}">${esc(c)}</span>`:`<span class="tag pr">${esc(c)}</span>`;}).join('');
+  const note=done?`<div class="evnote"><b>${esc(done.type)}</b> — ${esc(done.note)}</div>`:'';
+  const act=done?`<div class="evadd"><span class="chip-done">&#10003;</span></div>`:`<div class="evadd">+ Note</div>`;
+  return `<div class="evrow${done?' done':''}" style="--acc:${acc}" onclick="openDateByDay(${d.day})">
+    <div class="evdate"><div class="dd">${d.day}</div><div class="dw">${d.wd.slice(0,3)}</div></div>
+    <div class="evbody"><div class="evname">${esc(names)}</div><div class="evtags">${tags}</div>${note}</div>${act}</div>`;}).join('');}
+
+function dayObj(day){return DATA[MONTHS[cur]].find(d=>d.day===day);}
+function openDateByDay(day){openDate(dayObj(day));}
+function openDate(d){editId=null;const ev=d.codes.length;ptype=ev?"Timing / clash concern":"Add something here";
+ const existing=S.obs.find(o=>o.month===cur&&o.day===d.day);
+ const names=ev?d.codes.map(c=>evName(c)).join(', '):'No programme scheduled';
+ const mn=cap(MONTHS[cur]);
+ scope={type:'date',month:cur,day:d.day,label:`${d.day} ${mn} (${d.wd}) — ${names}`};
+ document.getElementById('shTitle').textContent=ev?'Observation on an event':'Observation on a date';
+ document.getElementById('shScope').innerHTML=`<b>${d.day} ${mn}</b> · ${d.wd} · ${esc(names)}`;
+ if(existing){editId=existing.id;ptype=existing.type;document.getElementById('shNote').value=existing.note;}
+ else document.getElementById('shNote').value='';
+ renderChips();openSheet();}
+function openOther(){promptDay();}
+function promptDay(){const mn=cap(MONTHS[cur]);const v=prompt('Which date in '+mn+'? Enter the day number:');
+ if(!v)return;const day=parseInt(v,10);const d=dayObj(day);if(!d){toast('No such date in '+mn);return;}openDate(d);}
+function openMonth(){editId=null;ptype="General comment";const mn=cap(MONTHS[cur]);
+ scope={type:'month',month:cur,day:null,label:`${mn} (whole month)`};
+ document.getElementById('shTitle').textContent='Comment on the month';
+ document.getElementById('shScope').innerHTML=`<b>${mn}</b> — anything about this month overall`;
+ document.getElementById('shNote').value='';renderChips();openSheet();}
+function openGeneral(){editId=null;ptype="General comment";
+ scope={type:'general',month:null,day:null,label:'General — whole calendar'};
+ document.getElementById('shTitle').textContent='General comment';
+ document.getElementById('shScope').innerHTML=`About the <b>whole 2027 calendar</b> — structure, balance, missing programmes`;
+ document.getElementById('shNote').value='';renderChips();openSheet();}
+function renderChips(){const el=document.getElementById('chips');el.innerHTML='';
+ TYPES.forEach(t=>{const b=document.createElement('button');b.className='chip'+(t===ptype?' on':'');b.textContent=t;b.onclick=()=>{ptype=t;renderChips();};el.appendChild(b);});}
+
+function openSheet(){const o=document.getElementById('ovl');o.classList.remove('hide');requestAnimationFrame(()=>o.classList.add('show'));}
+function closeSheet(){const o=document.getElementById('ovl');o.classList.remove('show');setTimeout(()=>o.classList.add('hide'),200);editId=null;}
+function saveObs(){const note=document.getElementById('shNote').value.trim();
+ if(!note){document.getElementById('shNote').focus();toast('Please write your observation');return;}
+ if(editId){const o=S.obs.find(x=>x.id===editId);if(o){o.type=ptype;o.note=note;}}
+ else S.obs.push({id:Date.now()+''+Math.floor(Math.random()*999),scope:scope.type,month:scope.month,day:scope.day,label:scope.label,type:ptype,note:note});
+ save();closeSheet();renderMonth();updateCount();toast(editId?'Updated':'Observation added');}
+function delObs(id){S.obs=S.obs.filter(x=>x.id!==id);save();renderMonth();updateCount();renderReview();}
+function editObsFromReview(id){const o=S.obs.find(x=>x.id===id);if(!o)return;closeReview();
+ editId=id;scope={type:o.scope,month:o.month,day:o.day,label:o.label};ptype=o.type;
+ document.getElementById('shTitle').textContent='Edit observation';
+ document.getElementById('shScope').innerHTML=esc(o.label);document.getElementById('shNote').value=o.note;renderChips();openSheet();}
+
+function updateCount(){const n=S.obs.length;document.getElementById('cnt').textContent=n;
+ const span=document.querySelector('.actioninner .cnt span');if(span)span.textContent=n===1?'observation ready':'observations ready';}
+
+function openReview(){document.getElementById('revMain').classList.remove('hide');document.getElementById('revThanks').classList.add('hide');
+ renderReview();const o=document.getElementById('ovl2');o.classList.remove('hide');requestAnimationFrame(()=>o.classList.add('show'));}
+function closeReview(){const o=document.getElementById('ovl2');o.classList.remove('show');setTimeout(()=>o.classList.add('hide'),200);}
+function renderReview(){const el=document.getElementById('revList');const sb=document.getElementById('submitBtn');
+ if(!S.obs.length){el.innerHTML='<div class="empty-note">No observations yet. Tap any date to add one.</div>';sb.style.display='none';return;}
+ sb.style.display='';
  const sorted=[...S.obs].sort((a,b)=>(a.month??99)-(b.month??99)||(a.day??0)-(b.day??0));
- el.innerHTML=sorted.map(o=>`<div class="obs"><div class="oh"><span class="os">${esc(o.label)}</span><span class="ot">${esc(o.type)}</span></div>
-  <p class="on">${esc(o.note)}</p><div class="oa"><button class="edit" onclick="editObs('${o.id}')">Edit</button><button onclick="delObs('${o.id}')">Delete</button></div></div>`).join("");}
-function updateCount(){document.getElementById('cnt').textContent=S.obs.length;}
-function buildText(){const today=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
- let t=`Reviewer: ${S.name}${S.role?(' ('+S.role+')'):''}\nDate: ${today}\nObservations: ${S.obs.length}\n----------------------------------------\n`;
- const sorted=[...S.obs].sort((a,b)=>(a.month??99)-(b.month??99)||(a.day??0)-(b.day??0));
- let i=1;sorted.forEach(o=>{t+=`${i}. [${o.type}] ${o.label}\n   -> ${o.note}\n`;i++;});return t;}
-function openSubmit(){document.getElementById('submitView').classList.remove('hide');document.getElementById('thanksView').classList.add('hide');
- document.getElementById('sendText').textContent=buildText();
- const empty=!S.obs.length;document.getElementById('emptyWarn').style.display=empty?'block':'none';
- document.getElementById('submitBtn').style.display=empty?'none':'inline-block';
- document.getElementById('ovl2').classList.remove('hide');}
-function closeSubmit(){document.getElementById('ovl2').classList.add('hide');}
+ el.innerHTML=sorted.map(o=>`<div class="revrow"><div class="rh"><span class="rs">${esc(o.label)}</span><span class="rt">${esc(o.type)}</span></div>
+   <p>${esc(o.note)}</p><div class="ra"><button class="e" onclick="editObsFromReview('${o.id}')">Edit</button><button onclick="delObs('${o.id}')">Delete</button></div></div>`).join('');}
+
 async function submitFeedback(){if(!S.obs.length){toast('Add at least one observation first');return;}
  const btn=document.getElementById('submitBtn');btn.disabled=true;btn.textContent='Submitting…';
  const batch=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():(Date.now()+'-'+Math.random());
@@ -262,14 +427,16 @@ async function submitFeedback(){if(!S.obs.length){toast('Add at least one observ
  try{const r=await fetch(SUPA_URL+'/rest/v1/feedback',{method:'POST',
     headers:{'apikey':SUPA_ANON,'Authorization':'Bearer '+SUPA_ANON,'Content-Type':'application/json','Prefer':'return=minimal'},
     body:JSON.stringify(rows)});
-  if(!r.ok){const tx=await r.text();throw new Error('HTTP '+r.status+' '+tx);}
-  const n=rows.length;S.obs=[];save();renderObs();if(curMonth!=null)renderMonth(curMonth);
-  document.getElementById('submitView').classList.add('hide');
-  document.getElementById('thanksMsg').textContent=`${n} observation${n>1?'s':''} submitted successfully. You can keep reviewing and submit more any time.`;
-  document.getElementById('thanksView').classList.remove('hide');
- }catch(e){toast('Could not submit — please check your connection and try again');btn.disabled=false;btn.textContent='Submit my feedback';}}
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  const n=rows.length;S.obs=[];save();renderMonth();updateCount();
+  document.getElementById('revMain').classList.add('hide');
+  document.getElementById('thanksMsg').textContent=`${n} observation${n>1?'s':''} submitted. You can keep reviewing and send more any time.`;
+  document.getElementById('revThanks').classList.remove('hide');
+ }catch(e){toast('Could not submit — check your connection');btn.disabled=false;btn.textContent='Submit my feedback';}}
+
+document.getElementById('ovl').addEventListener('click',e=>{if(e.target.id==='ovl')closeSheet();});
+document.getElementById('ovl2').addEventListener('click',e=>{if(e.target.id==='ovl2')closeReview();});
 load();
-if(S.name){document.getElementById('gate').classList.add('hide');document.getElementById('app').classList.remove('hide');renderShell();renderMonth(curMonth);renderObs();}
-document.getElementById('ovl').addEventListener('click',e=>{if(e.target.id==='ovl')closeModal();});
-document.getElementById('ovl2').addEventListener('click',e=>{if(e.target.id==='ovl2')closeSubmit();});
-</script></body></html>
+if(S.name){document.getElementById('gName').value=S.name;document.getElementById('gRole').value=S.role;showApp();}
+</script>
+</body></html>
